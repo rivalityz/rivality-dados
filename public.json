@@ -1,6 +1,12 @@
 {
  "sample": false,
- "updatedAt": "2026-12-12T19:20:43.758Z",
+ "updatedAt": "2026-12-12T20:40:52.682Z",
+ "creator": {
+  "fullClears": 853,
+  "checkpoints": 66,
+  "division": "💎 Diamond · +500",
+  "title": "Mestre das Raids"
+ },
  "stats": {
   "players": 7,
   "servers": 5,
