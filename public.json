@@ -1,0 +1,113 @@
+{
+ "sample": false,
+ "updatedAt": "2026-12-12T19:18:35.578Z",
+ "stats": {
+  "players": 7,
+  "servers": 5,
+  "completions": 14193,
+  "fullClears": 13034
+ },
+ "servers": [
+  {
+   "name": "Destiny 1 Brasil XBOX",
+   "members": 1106
+  },
+  {
+   "name": "Poke Night",
+   "members": 179
+  },
+  {
+   "name": "Fresh",
+   "members": 59
+  },
+  {
+   "name": "farms",
+   "members": 45
+  }
+ ],
+ "leaderboard": {
+  "hoje": [],
+  "semana": [
+   [
+    "atomz#1187",
+    49,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    42,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "girls kissing#7292",
+    38,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Rivality#3977",
+    24,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "J#9375",
+    9,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "zPandah#4578",
+    2,
+    0,
+    "Mestre das Raids"
+   ]
+  ],
+  "geral": [
+   [
+    "girls kissing#7292",
+    3352,
+    8,
+    "Mestre das Raids"
+   ],
+   [
+    "atomz#1187",
+    3333,
+    148,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    1964,
+    74,
+    "Mestre das Raids"
+   ],
+   [
+    "zPandah#4578",
+    1758,
+    582,
+    "Mestre das Raids"
+   ],
+   [
+    "J#9375",
+    1114,
+    157,
+    "Mestre das Raids"
+   ],
+   [
+    "Rivality#3977",
+    853,
+    66,
+    "Mestre das Raids"
+   ],
+   [
+    "Star#4903",
+    660,
+    124,
+    "Mestre das Raids"
+   ]
+  ]
+ }
+}
