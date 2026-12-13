@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-13T17:09:51.645Z",
+ "updatedAt": "2026-12-13T18:09:51.753Z",
  "creator": {
   "fullClears": 883,
   "checkpoints": 66,
@@ -8,10 +8,10 @@
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 8,
+  "players": 9,
   "servers": 5,
-  "completions": 15793,
-  "fullClears": 14599
+  "completions": 16002,
+  "fullClears": 14709
  },
  "servers": [
   {
@@ -125,6 +125,12 @@
     660,
     124,
     "Mestre das Raids"
+   ],
+   [
+    "C#0160",
+    110,
+    99,
+    "Veterano de Raids"
    ]
   ]
  }
