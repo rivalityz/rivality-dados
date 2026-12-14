@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-14T17:04:54.141Z",
+ "updatedAt": "2026-12-14T18:04:54.223Z",
  "creator": {
   "fullClears": 913,
   "checkpoints": 66,
@@ -8,10 +8,10 @@
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 11,
+  "players": 12,
   "servers": 5,
-  "completions": 16919,
-  "fullClears": 15362
+  "completions": 17709,
+  "fullClears": 15863
  },
  "servers": [
   {
@@ -83,6 +83,12 @@
     "Veterano de Raids"
    ],
    [
+    "Zeus12213#1192",
+    12,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "zPandah#4578",
     2,
     0,
@@ -139,16 +145,16 @@
     "Mestre das Raids"
    ],
    [
+    "Zeus12213#1192",
+    501,
+    289,
+    "Mestre das Raids"
+   ],
+   [
     "Zip#7178",
     468,
     98,
     "Mestre das Raids"
-   ],
-   [
-    "Cookie Pisca#5330",
-    149,
-    166,
-    "Veterano de Raids"
    ]
   ]
  }
