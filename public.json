@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-14T05:34:53.038Z",
+ "updatedAt": "2026-12-14T08:04:53.285Z",
  "creator": {
   "fullClears": 913,
   "checkpoints": 66,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 11,
   "servers": 5,
-  "completions": 16915,
-  "fullClears": 15358
+  "completions": 16917,
+  "fullClears": 15360
  },
  "servers": [
   {
@@ -40,16 +40,22 @@
     "Mestre das Raids"
    ],
    [
+    "Cookie Pisca#5330",
+    2,
+    2,
+    "Veterano de Raids"
+   ],
+   [
     "J#9375",
     2,
     0,
     "Mestre das Raids"
    ],
    [
-    "Cookie Pisca#5330",
+    "girls kissing#7292",
     1,
-    2,
-    "Veterano de Raids"
+    0,
+    "Mestre das Raids"
    ],
    [
     "LA FLAME#1434",
@@ -85,7 +91,7 @@
    ],
    [
     "girls kissing#7292",
-    39,
+    40,
     0,
     "Mestre das Raids"
    ],
@@ -103,7 +109,7 @@
    ],
    [
     "Cookie Pisca#5330",
-    15,
+    16,
     6,
     "Veterano de Raids"
    ],
@@ -117,7 +123,7 @@
   "geral": [
    [
     "girls kissing#7292",
-    3353,
+    3354,
     8,
     "Mestre das Raids"
    ],
@@ -171,7 +177,7 @@
    ],
    [
     "Cookie Pisca#5330",
-    148,
+    149,
     166,
     "Veterano de Raids"
    ]
