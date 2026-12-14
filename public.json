@@ -1,17 +1,17 @@
 {
  "sample": false,
- "updatedAt": "2026-12-14T00:34:52.540Z",
+ "updatedAt": "2026-12-14T01:34:52.673Z",
  "creator": {
-  "fullClears": 903,
+  "fullClears": 906,
   "checkpoints": 66,
   "division": "💎 Diamond · +500",
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 10,
+  "players": 11,
   "servers": 5,
-  "completions": 16590,
-  "fullClears": 15199
+  "completions": 16906,
+  "fullClears": 15349
  },
  "servers": [
   {
@@ -35,7 +35,7 @@
   "hoje": [
    [
     "Rivality#3977",
-    20,
+    23,
     0,
     "Mestre das Raids"
    ],
@@ -44,12 +44,18 @@
     2,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "Cookie Pisca#5330",
+    0,
+    2,
+    "Veterano de Raids"
    ]
   ],
   "semana": [
    [
     "Rivality#3977",
-    74,
+    77,
     0,
     "Mestre das Raids"
    ],
@@ -88,6 +94,12 @@
     24,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "Cookie Pisca#5330",
+    14,
+    6,
+    "Veterano de Raids"
    ],
    [
     "zPandah#4578",
@@ -135,7 +147,7 @@
    ],
    [
     "Rivality#3977",
-    903,
+    906,
     66,
     "Mestre das Raids"
    ],
@@ -152,9 +164,9 @@
     "Mestre das Raids"
    ],
    [
-    "C#0160",
-    110,
-    99,
+    "Cookie Pisca#5330",
+    147,
+    166,
     "Veterano de Raids"
    ]
   ]
