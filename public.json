@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-14T22:04:54.619Z",
+ "updatedAt": "2026-12-14T22:34:54.682Z",
  "creator": {
   "fullClears": 913,
   "checkpoints": 66,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 12,
   "servers": 5,
-  "completions": 17711,
-  "fullClears": 15865
+  "completions": 17713,
+  "fullClears": 15867
  },
  "servers": [
   {
@@ -35,12 +35,18 @@
   "hoje": [
    [
     "J#9375",
-    1,
+    2,
     0,
     "Mestre das Raids"
    ],
    [
     "LA FLAME#1434",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zip#7178",
     1,
     0,
     "Mestre das Raids"
@@ -73,13 +79,13 @@
    ],
    [
     "Zip#7178",
-    41,
+    42,
     0,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    37,
+    38,
     0,
     "Mestre das Raids"
    ],
@@ -141,7 +147,7 @@
    ],
    [
     "J#9375",
-    1142,
+    1143,
     157,
     "Mestre das Raids"
    ],
@@ -165,7 +171,7 @@
    ],
    [
     "Zip#7178",
-    468,
+    469,
     98,
     "Mestre das Raids"
    ]
