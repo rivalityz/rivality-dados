@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-15T00:03:51.325Z",
+ "updatedAt": "2026-12-15T00:13:51.344Z",
  "creator": {
   "fullClears": 909,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 12,
   "servers": 5,
-  "completions": 16949,
-  "fullClears": 15502
+  "completions": 16952,
+  "fullClears": 15504
  },
  "servers": [
   {
@@ -46,6 +46,18 @@
     "Mestre das Raids"
    ],
    [
+    "atomz#1187",
+    2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "LA FLAME#1434",
     2,
     0,
@@ -54,20 +66,8 @@
    [
     "Cookie Pisca#5330",
     1,
-    1,
+    2,
     "Veterano de Raids"
-   ],
-   [
-    "atomz#1187",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    1,
-    0,
-    "Mestre das Raids"
    ]
   ],
   "semana": [
@@ -79,13 +79,13 @@
    ],
    [
     "atomz#1187",
-    55,
+    56,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    49,
+    50,
     0,
     "Mestre das Raids"
    ],
@@ -116,7 +116,7 @@
    [
     "Cookie Pisca#5330",
     17,
-    7,
+    8,
     "Veterano de Raids"
    ],
    [
@@ -141,13 +141,13 @@
    ],
    [
     "atomz#1187",
-    3311,
+    3312,
     143,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    1929,
+    1930,
     66,
     "Mestre das Raids"
    ],
