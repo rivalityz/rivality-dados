@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-15T03:53:00.704Z",
+ "updatedAt": "2026-12-15T04:23:00.715Z",
  "creator": {
   "fullClears": 909,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 12,
   "servers": 5,
-  "completions": 16962,
-  "fullClears": 15514
+  "completions": 16963,
+  "fullClears": 15515
  },
  "servers": [
   {
@@ -52,6 +52,12 @@
     "Mestre das Raids"
    ],
    [
+    "Zeus12213#1192",
+    3,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "Cookie Pisca#5330",
     2,
     2,
@@ -71,12 +77,6 @@
    ],
    [
     "LA FLAME#1434",
-    2,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zeus12213#1192",
     2,
     0,
     "Mestre das Raids"
@@ -133,7 +133,7 @@
    ],
    [
     "Zeus12213#1192",
-    14,
+    15,
     0,
     "Mestre das Raids"
    ],
@@ -201,7 +201,7 @@
    ],
    [
     "Zeus12213#1192",
-    472,
+    473,
     244,
     "Mestre das Raids"
    ]
