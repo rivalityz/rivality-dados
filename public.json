@@ -1,17 +1,17 @@
 {
  "sample": false,
- "updatedAt": "2026-12-14T23:34:54.761Z",
+ "updatedAt": "2026-12-15T00:03:51.325Z",
  "creator": {
-  "fullClears": 913,
-  "checkpoints": 66,
+  "fullClears": 909,
+  "checkpoints": 64,
   "division": "💎 Diamond · +500",
   "title": "Mestre das Raids"
  },
  "stats": {
   "players": 12,
   "servers": 5,
-  "completions": 17720,
-  "fullClears": 15874
+  "completions": 16949,
+  "fullClears": 15502
  },
  "servers": [
   {
@@ -34,13 +34,13 @@
  "leaderboard": {
   "hoje": [
    [
-    "J#9375",
-    3,
+    "Zip#7178",
+    4,
     0,
     "Mestre das Raids"
    ],
    [
-    "Zip#7178",
+    "J#9375",
     3,
     0,
     "Mestre das Raids"
@@ -50,6 +50,12 @@
     2,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "Cookie Pisca#5330",
+    1,
+    1,
+    "Veterano de Raids"
    ],
    [
     "atomz#1187",
@@ -62,12 +68,6 @@
     1,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "Cookie Pisca#5330",
-    1,
-    0,
-    "Lenda das Raids"
    ]
   ],
   "semana": [
@@ -91,7 +91,7 @@
    ],
    [
     "Zip#7178",
-    44,
+    45,
     0,
     "Mestre das Raids"
    ],
@@ -116,8 +116,8 @@
    [
     "Cookie Pisca#5330",
     17,
-    6,
-    "Lenda das Raids"
+    7,
+    "Veterano de Raids"
    ],
    [
     "Zeus12213#1192",
@@ -135,62 +135,62 @@
   "geral": [
    [
     "girls kissing#7292",
-    3356,
+    3330,
     8,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3339,
-    148,
+    3311,
+    143,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    1971,
-    74,
-    "Mestre das Raids"
-   ],
-   [
-    "zPandah#4578",
-    1758,
-    582,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    1501,
-    35,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    1144,
-    157,
-    "Mestre das Raids"
-   ],
-   [
-    "Rivality#3977",
-    913,
+    1929,
     66,
     "Mestre das Raids"
    ],
    [
-    "Star#4903",
-    660,
-    124,
+    "zPandah#4578",
+    1644,
+    436,
     "Mestre das Raids"
    ],
    [
-    "Zeus12213#1192",
-    501,
-    289,
+    "LA FLAME#1434",
+    1468,
+    29,
+    "Mestre das Raids"
+   ],
+   [
+    "J#9375",
+    1106,
+    139,
+    "Mestre das Raids"
+   ],
+   [
+    "Rivality#3977",
+    909,
+    64,
+    "Mestre das Raids"
+   ],
+   [
+    "Star#4903",
+    628,
+    58,
     "Mestre das Raids"
    ],
    [
     "Zip#7178",
     471,
-    98,
+    53,
+    "Mestre das Raids"
+   ],
+   [
+    "Zeus12213#1192",
+    470,
+    244,
     "Mestre das Raids"
    ]
   ]
