@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-15T07:23:01.013Z",
+ "updatedAt": "2026-12-15T17:23:02.051Z",
  "creator": {
   "fullClears": 909,
   "checkpoints": 64,
@@ -32,118 +32,8 @@
   }
  ],
  "leaderboard": {
-  "hoje": [
-   [
-    "Zip#7178",
-    8,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zeus12213#1192",
-    4,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "girls kissing#7292",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Cookie Pisca#5330",
-    2,
-    2,
-    "Veterano de Raids"
-   ],
-   [
-    "atomz#1187",
-    2,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    2,
-    0,
-    "Mestre das Raids"
-   ]
-  ],
-  "semana": [
-   [
-    "Rivality#3977",
-    84,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    56,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    51,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zip#7178",
-    49,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "girls kissing#7292",
-    45,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    39,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    27,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Cookie Pisca#5330",
-    18,
-    8,
-    "Veterano de Raids"
-   ],
-   [
-    "Zeus12213#1192",
-    16,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "zPandah#4578",
-    2,
-    0,
-    "Mestre das Raids"
-   ]
-  ],
+  "hoje": [],
+  "semana": [],
   "geral": [
    [
     "girls kissing#7292",
