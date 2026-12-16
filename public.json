@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-16T17:23:04.616Z",
+ "updatedAt": "2026-12-16T20:23:04.895Z",
  "creator": {
   "fullClears": 909,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 12,
   "servers": 5,
-  "completions": 17023,
-  "fullClears": 15575
+  "completions": 17024,
+  "fullClears": 15576
  },
  "servers": [
   {
@@ -32,7 +32,14 @@
   }
  ],
  "leaderboard": {
-  "hoje": [],
+  "hoje": [
+   [
+    "LA FLAME#1434",
+    1,
+    0,
+    "Mestre das Raids"
+   ]
+  ],
   "semana": [
    [
     "aycloxz#6173",
@@ -54,7 +61,7 @@
    ],
    [
     "LA FLAME#1434",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
@@ -104,7 +111,7 @@
    ],
    [
     "LA FLAME#1434",
-    1475,
+    1476,
     29,
     "Mestre das Raids"
    ],
