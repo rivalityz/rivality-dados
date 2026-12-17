@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-17T05:54:16.917Z",
+ "updatedAt": "2026-12-17T06:24:16.990Z",
  "creator": {
   "fullClears": 909,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 15,
   "servers": 5,
-  "completions": 20398,
-  "fullClears": 17633
+  "completions": 20399,
+  "fullClears": 17634
  },
  "servers": [
   {
@@ -52,6 +52,12 @@
     "Mestre das Raids"
    ],
    [
+    "girls kissing#7292",
+    2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "zPandah#4578",
     2,
     0,
@@ -62,12 +68,6 @@
     1,
     0,
     "Lenda das Raids"
-   ],
-   [
-    "girls kissing#7292",
-    1,
-    0,
-    "Mestre das Raids"
    ],
    [
     "LA FLAME#1434",
@@ -120,6 +120,12 @@
     "Mestre das Raids"
    ],
    [
+    "girls kissing#7292",
+    3,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "J#9375",
     3,
     0,
@@ -130,18 +136,12 @@
     3,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "girls kissing#7292",
-    2,
-    0,
-    "Mestre das Raids"
    ]
   ],
   "geral": [
    [
     "girls kissing#7292",
-    3335,
+    3336,
     8,
     "Mestre das Raids"
    ],
