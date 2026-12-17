@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-16T23:53:05.324Z",
+ "updatedAt": "2026-12-17T00:21:13.700Z",
  "creator": {
   "fullClears": 909,
   "checkpoints": 64,
@@ -8,15 +8,15 @@
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 14,
+  "players": 15,
   "servers": 5,
-  "completions": 19026,
-  "fullClears": 16848
+  "completions": 20388,
+  "fullClears": 17623
  },
  "servers": [
   {
    "name": "Destiny 1 Brasil XBOX",
-   "members": 1106
+   "members": 1104
   },
   {
    "name": "Poke Night",
@@ -35,7 +35,7 @@
   "hoje": [
    [
     "Zip#7178",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
@@ -44,6 +44,12 @@
     1,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "Cookie Pisca#5330",
+    1,
+    0,
+    "Lenda das Raids"
    ],
    [
     "LA FLAME#1434",
@@ -55,7 +61,7 @@
   "semana": [
    [
     "Zip#7178",
-    18,
+    20,
     0,
     "Mestre das Raids"
    ],
@@ -78,6 +84,12 @@
     "Mestre das Raids"
    ],
    [
+    "uremmy#2715",
+    8,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "zPandah#4578",
     4,
     0,
@@ -94,6 +106,12 @@
     1,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "Cookie Pisca#5330",
+    1,
+    0,
+    "Lenda das Raids"
    ],
    [
     "girls kissing#7292",
@@ -146,6 +164,12 @@
     "Mestre das Raids"
    ],
    [
+    "uremmy#2715",
+    772,
+    587,
+    "Mestre das Raids"
+   ],
+   [
     "yumeii#4874",
     764,
     184,
@@ -155,12 +179,6 @@
     "Star#4903",
     628,
     58,
-    "Mestre das Raids"
-   ],
-   [
-    "Blasco#5469",
-    503,
-    546,
     "Mestre das Raids"
    ]
   ]
