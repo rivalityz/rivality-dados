@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-18T19:13:26.864Z",
+ "updatedAt": "2026-12-18T20:13:26.982Z",
  "creator": {
   "fullClears": 909,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 16,
   "servers": 5,
-  "completions": 20564,
-  "fullClears": 17761
+  "completions": 20565,
+  "fullClears": 17762
  },
  "servers": [
   {
@@ -33,6 +33,12 @@
  ],
  "leaderboard": {
   "hoje": [
+   [
+    "zPandah#4578",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
    [
     "Cookie Pisca#5330",
     0,
@@ -67,7 +73,7 @@
    ],
    [
     "zPandah#4578",
-    10,
+    11,
     0,
     "Mestre das Raids"
    ],
@@ -123,7 +129,7 @@
    ],
    [
     "zPandah#4578",
-    1654,
+    1655,
     436,
     "Mestre das Raids"
    ],
