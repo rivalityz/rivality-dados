@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-17T23:13:23.721Z",
+ "updatedAt": "2026-12-18T00:13:23.765Z",
  "creator": {
   "fullClears": 909,
   "checkpoints": 64,
@@ -10,7 +10,7 @@
  "stats": {
   "players": 16,
   "servers": 5,
-  "completions": 20555,
+  "completions": 20556,
   "fullClears": 17756
  },
  "servers": [
@@ -54,7 +54,7 @@
    [
     "Cookie Pisca#5330",
     2,
-    1,
+    2,
     "Lenda das Raids"
    ]
   ],
@@ -110,7 +110,7 @@
    [
     "Cookie Pisca#5330",
     3,
-    1,
+    2,
     "Lenda das Raids"
    ],
    [
