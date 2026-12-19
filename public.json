@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-19T01:43:27.716Z",
+ "updatedAt": "2026-12-19T02:43:27.789Z",
  "creator": {
   "fullClears": 914,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 16,
   "servers": 5,
-  "completions": 20574,
-  "fullClears": 17771
+  "completions": 20575,
+  "fullClears": 17772
  },
  "servers": [
   {
@@ -58,6 +58,12 @@
     "Mestre das Raids"
    ],
    [
+    "Zip#7178",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "Cookie Pisca#5330",
     0,
     1,
@@ -67,7 +73,7 @@
   "semana": [
    [
     "Zip#7178",
-    24,
+    25,
     0,
     "Mestre das Raids"
    ],
