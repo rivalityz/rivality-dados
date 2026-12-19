@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-19T19:43:29.572Z",
+ "updatedAt": "2026-12-19T20:13:29.612Z",
  "creator": {
-  "fullClears": 921,
+  "fullClears": 924,
   "checkpoints": 64,
   "division": "💎 Diamond · +500",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 16,
   "servers": 5,
-  "completions": 20599,
-  "fullClears": 17794
+  "completions": 20605,
+  "fullClears": 17800
  },
  "servers": [
   {
@@ -35,13 +35,13 @@
   "hoje": [
    [
     "J#9375",
-    7,
+    10,
     0,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    7,
+    10,
     0,
     "Mestre das Raids"
    ],
@@ -66,8 +66,20 @@
     "Mestre das Raids"
    ],
    [
+    "Rivality#3977",
+    15,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "atomz#1187",
     14,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "J#9375",
+    13,
     0,
     "Mestre das Raids"
    ],
@@ -84,12 +96,6 @@
     "Mestre das Raids"
    ],
    [
-    "Rivality#3977",
-    12,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "Blasco#5469",
     10,
     2,
@@ -97,12 +103,6 @@
    ],
    [
     "girls kissing#7292",
-    10,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
     10,
     0,
     "Mestre das Raids"
@@ -147,13 +147,13 @@
    ],
    [
     "J#9375",
-    1116,
+    1119,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    921,
+    924,
     64,
     "Mestre das Raids"
    ],
