@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-19T07:43:28.421Z",
+ "updatedAt": "2026-12-19T08:43:28.528Z",
  "creator": {
   "fullClears": 914,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 16,
   "servers": 5,
-  "completions": 20578,
-  "fullClears": 17774
+  "completions": 20579,
+  "fullClears": 17775
  },
  "servers": [
   {
@@ -40,15 +40,15 @@
     "Mestre das Raids"
    ],
    [
-    "zPandah#4578",
+    "Blasco#5469",
     3,
-    0,
+    1,
     "Mestre das Raids"
    ],
    [
-    "Blasco#5469",
-    2,
-    1,
+    "zPandah#4578",
+    3,
+    0,
     "Mestre das Raids"
    ],
    [
@@ -109,7 +109,7 @@
    ],
    [
     "Blasco#5469",
-    8,
+    9,
     2,
     "Mestre das Raids"
    ],
