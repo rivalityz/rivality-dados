@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-20T11:43:30.706Z",
+ "updatedAt": "2026-12-20T12:13:30.726Z",
  "creator": {
   "fullClears": 978,
   "checkpoints": 64,
@@ -8,10 +8,10 @@
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 16,
+  "players": 17,
   "servers": 5,
-  "completions": 20878,
-  "fullClears": 17989
+  "completions": 21116,
+  "fullClears": 18224
  },
  "servers": [
   {
@@ -46,6 +46,12 @@
     "Mestre das Raids"
    ],
    [
+    "cosmyell#5986",
+    13,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Zip#7178",
     9,
     0,
@@ -53,7 +59,7 @@
    ],
    [
     "girls kissing#7292",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
@@ -71,6 +77,12 @@
    ]
   ],
   "semana": [
+   [
+    "cosmyell#5986",
+    73,
+    0,
+    "Lenda das Raids"
+   ],
    [
     "Rivality#3977",
     69,
@@ -90,14 +102,14 @@
     "Mestre das Raids"
    ],
    [
-    "aycloxz#6173",
-    16,
+    "girls kissing#7292",
+    17,
     0,
     "Mestre das Raids"
    ],
    [
-    "girls kissing#7292",
-    15,
+    "aycloxz#6173",
+    16,
     0,
     "Mestre das Raids"
    ],
@@ -124,18 +136,12 @@
     12,
     3,
     "Mestre das Raids"
-   ],
-   [
-    "L3tra D#3597",
-    10,
-    4,
-    "Lenda das Raids"
    ]
   ],
   "geral": [
    [
     "girls kissing#7292",
-    3348,
+    3350,
     8,
     "Mestre das Raids"
    ],
