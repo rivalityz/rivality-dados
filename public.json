@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-20T17:32:41.324Z",
+ "updatedAt": "2026-12-20T17:41:09.216Z",
  "creator": {
   "fullClears": 978,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 18,
   "servers": 5,
-  "completions": 21206,
-  "fullClears": 18280
+  "completions": 21204,
+  "fullClears": 18278
  },
  "servers": [
   {
@@ -32,20 +32,7 @@
   }
  ],
  "leaderboard": {
-  "hoje": [
-   [
-    "girls kissing#7292",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    1,
-    0,
-    "Mestre das Raids"
-   ]
-  ],
+  "hoje": [],
   "semana": [
    [
     "cosmyell#5986",
@@ -61,7 +48,7 @@
    ],
    [
     "J#9375",
-    36,
+    35,
     0,
     "Mestre das Raids"
    ],
@@ -73,7 +60,7 @@
    ],
    [
     "girls kissing#7292",
-    24,
+    23,
     0,
     "Mestre das Raids"
    ],
@@ -111,7 +98,7 @@
   "geral": [
    [
     "girls kissing#7292",
-    3357,
+    3356,
     8,
     "Mestre das Raids"
    ],
@@ -141,7 +128,7 @@
    ],
    [
     "J#9375",
-    1142,
+    1141,
     139,
     "Mestre das Raids"
    ],
