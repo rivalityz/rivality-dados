@@ -1,17 +1,17 @@
 {
  "sample": false,
- "updatedAt": "2026-12-20T20:37:35.484Z",
+ "updatedAt": "2026-12-20T21:07:35.520Z",
  "creator": {
-  "fullClears": 997,
+  "fullClears": 999,
   "checkpoints": 64,
   "division": "💎 Diamond · +500",
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 18,
+  "players": 21,
   "servers": 5,
-  "completions": 21238,
-  "fullClears": 18312
+  "completions": 21599,
+  "fullClears": 18495
  },
  "servers": [
   {
@@ -35,13 +35,13 @@
   "hoje": [
    [
     "Rivality#3977",
-    19,
+    21,
     0,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    11,
+    13,
     0,
     "Mestre das Raids"
    ],
@@ -55,7 +55,7 @@
   "semana": [
    [
     "Rivality#3977",
-    88,
+    90,
     0,
     "Mestre das Raids"
    ],
@@ -67,7 +67,7 @@
    ],
    [
     "J#9375",
-    46,
+    48,
     0,
     "Mestre das Raids"
    ],
@@ -147,13 +147,13 @@
    ],
    [
     "J#9375",
-    1152,
+    1154,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    997,
+    999,
     64,
     "Mestre das Raids"
    ],
