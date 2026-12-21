@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-21T01:44:03.229Z",
+ "updatedAt": "2026-12-21T02:14:03.293Z",
  "creator": {
   "fullClears": 1013,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 21,
   "servers": 5,
-  "completions": 21624,
-  "fullClears": 18520
+  "completions": 21625,
+  "fullClears": 18521
  },
  "servers": [
   {
@@ -41,7 +41,7 @@
    ],
    [
     "J#9375",
-    24,
+    25,
     0,
     "Mestre das Raids"
    ],
@@ -67,7 +67,7 @@
    ],
    [
     "J#9375",
-    59,
+    60,
     0,
     "Mestre das Raids"
    ],
@@ -147,7 +147,7 @@
    ],
    [
     "J#9375",
-    1165,
+    1166,
     139,
     "Mestre das Raids"
    ],
