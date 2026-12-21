@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-21T12:18:33.070Z",
+ "updatedAt": "2026-12-21T12:48:33.131Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 21,
   "servers": 5,
-  "completions": 21633,
-  "fullClears": 18529
+  "completions": 21634,
+  "fullClears": 18530
  },
  "servers": [
   {
@@ -46,16 +46,16 @@
     "Mestre das Raids"
    ],
    [
+    "cosmyell#5986",
+    4,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "girls kissing#7292",
     4,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "cosmyell#5986",
-    3,
-    0,
-    "Lenda das Raids"
    ]
   ],
   "semana": [
@@ -67,7 +67,7 @@
    ],
    [
     "cosmyell#5986",
-    76,
+    77,
     0,
     "Lenda das Raids"
    ],
