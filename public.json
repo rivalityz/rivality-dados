@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-21T18:18:33.667Z",
+ "updatedAt": "2026-12-21T19:18:33.785Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 23,
   "servers": 5,
-  "completions": 22356,
-  "fullClears": 18901
+  "completions": 22360,
+  "fullClears": 18905
  },
  "servers": [
   {
@@ -33,6 +33,12 @@
  ],
  "leaderboard": {
   "hoje": [
+   [
+    "Zip#7178",
+    4,
+    0,
+    "Mestre das Raids"
+   ],
    [
     "cosmyell#5986",
     3,
@@ -61,7 +67,7 @@
    ],
    [
     "Zip#7178",
-    34,
+    38,
     0,
     "Mestre das Raids"
    ],
