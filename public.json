@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-22T06:52:13.110Z",
+ "updatedAt": "2026-12-22T12:52:13.715Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 25,
   "servers": 6,
-  "completions": 24402,
-  "fullClears": 19434
+  "completions": 24403,
+  "fullClears": 19435
  },
  "servers": [
   {
@@ -125,7 +125,7 @@
    ],
    [
     "girls kissing#7292",
-    28,
+    29,
     0,
     "Mestre das Raids"
    ],
@@ -163,7 +163,7 @@
   "geral": [
    [
     "girls kissing#7292",
-    3361,
+    3362,
     8,
     "Mestre das Raids"
    ],
