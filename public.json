@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-22T04:27:12.677Z",
+ "updatedAt": "2026-12-22T04:57:12.869Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 25,
   "servers": 6,
-  "completions": 24400,
-  "fullClears": 19433
+  "completions": 24401,
+  "fullClears": 19434
  },
  "servers": [
   {
@@ -39,7 +39,7 @@
   "hoje": [
    [
     "Zip#7178",
-    45,
+    46,
     0,
     "Mestre das Raids"
    ],
@@ -113,7 +113,7 @@
    ],
    [
     "Zip#7178",
-    79,
+    80,
     0,
     "Mestre das Raids"
    ],
