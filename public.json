@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-22T02:48:34.554Z",
+ "updatedAt": "2026-12-22T03:22:13.417Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -8,10 +8,10 @@
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 24,
+  "players": 25,
   "servers": 5,
-  "completions": 22985,
-  "fullClears": 19234
+  "completions": 24398,
+  "fullClears": 19431
  },
  "servers": [
   {
