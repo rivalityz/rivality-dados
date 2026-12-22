@@ -1,17 +1,17 @@
 {
  "sample": false,
- "updatedAt": "2026-12-22T03:27:22.467Z",
+ "updatedAt": "2026-12-22T03:32:34.498Z",
  "creator": {
-  "fullClears": 1017,
+  "fullClears": 978,
   "checkpoints": 64,
-  "division": "🎓 Teacher · +1000",
+  "division": "💎 Diamond · +500",
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 25,
+  "players": 18,
   "servers": 5,
-  "completions": 24398,
-  "fullClears": 19431
+  "completions": 21206,
+  "fullClears": 18280
  },
  "servers": [
   {
@@ -32,126 +32,65 @@
   }
  ],
  "leaderboard": {
-  "hoje": [
-   [
-    "Zip#7178",
-    45,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    9,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    9,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "cosmyell#5986",
-    6,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "atomz#1187",
-    4,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Cookie Pisca#5330",
-    4,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "uremmy#2715",
-    4,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    3,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "Blasco#5469",
-    1,
-    0,
-    "Mestre das Raids"
-   ]
-  ],
+  "hoje": [],
   "semana": [
    [
-    "Rivality#3977",
-    108,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "cosmyell#5986",
-    90,
+    73,
     0,
     "Lenda das Raids"
    ],
    [
-    "Zip#7178",
-    79,
+    "Rivality#3977",
+    69,
     0,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    70,
+    36,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zip#7178",
+    34,
     0,
     "Mestre das Raids"
    ],
    [
     "girls kissing#7292",
-    28,
+    24,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    23,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    22,
+    16,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    18,
+    14,
     0,
     "Mestre das Raids"
    ],
    [
-    "Ren#1693",
+    "LA FLAME#1434",
     13,
-    5,
-    "Lenda das Raids"
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "zPandah#4578",
+    13,
+    0,
+    "Mestre das Raids"
    ],
    [
     "Blasco#5469",
-    13,
+    12,
     3,
     "Mestre das Raids"
    ]
@@ -159,19 +98,19 @@
   "geral": [
    [
     "girls kissing#7292",
-    3361,
+    3357,
     8,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3330,
+    3326,
     143,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    1954,
+    1947,
     66,
     "Mestre das Raids"
    ],
@@ -183,25 +122,25 @@
    ],
    [
     "LA FLAME#1434",
-    1490,
+    1481,
     29,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    1176,
+    1142,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1017,
+    978,
     64,
     "Mestre das Raids"
    ],
    [
     "uremmy#2715",
-    776,
+    772,
     587,
     "Mestre das Raids"
    ],
