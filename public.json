@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T17:20:14.011Z",
+ "updatedAt": "2026-12-23T17:50:14.024Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25021,
-  "fullClears": 19837
+  "completions": 25024,
+  "fullClears": 19840
  },
  "servers": [
   {
@@ -36,16 +36,35 @@
   }
  ],
  "leaderboard": {
-  "hoje": [],
-  "semana": [
+  "hoje": [
    [
-    "Cookie Pisca#5330",
-    10,
+    "cosmyell#5986",
+    1,
     0,
     "Lenda das Raids"
    ],
    [
+    "fireblade#1541",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zeus12213#1192",
+    1,
+    0,
+    "Mestre das Raids"
+   ]
+  ],
+  "semana": [
+   [
     "cosmyell#5986",
+    11,
+    0,
+    "Lenda das Raids"
+   ],
+   [
+    "Cookie Pisca#5330",
     10,
     0,
     "Lenda das Raids"
@@ -58,7 +77,13 @@
    ],
    [
     "Zeus12213#1192",
-    6,
+    7,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "fireblade#1541",
+    5,
     0,
     "Mestre das Raids"
    ],
@@ -76,12 +101,6 @@
    ],
    [
     "aycloxz#6173",
-    4,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "fireblade#1541",
     4,
     0,
     "Mestre das Raids"
