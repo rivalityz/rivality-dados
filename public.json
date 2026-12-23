@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T17:50:14.024Z",
+ "updatedAt": "2026-12-23T18:50:14.109Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25024,
-  "fullClears": 19840
+  "completions": 25027,
+  "fullClears": 19843
  },
  "servers": [
   {
@@ -39,19 +39,19 @@
   "hoje": [
    [
     "cosmyell#5986",
-    1,
+    2,
     0,
     "Lenda das Raids"
    ],
    [
     "fireblade#1541",
-    1,
+    2,
     0,
     "Mestre das Raids"
    ],
    [
     "Zeus12213#1192",
-    1,
+    2,
     0,
     "Mestre das Raids"
    ]
@@ -59,7 +59,7 @@
   "semana": [
    [
     "cosmyell#5986",
-    11,
+    12,
     0,
     "Lenda das Raids"
    ],
@@ -77,13 +77,13 @@
    ],
    [
     "Zeus12213#1192",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
    [
     "fireblade#1541",
-    5,
+    6,
     0,
     "Mestre das Raids"
    ],
