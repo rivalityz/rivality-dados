@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T16:50:13.927Z",
+ "updatedAt": "2026-12-23T17:20:14.011Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -36,68 +36,7 @@
   }
  ],
  "leaderboard": {
-  "hoje": [
-   [
-    "Cookie Pisca#5330",
-    10,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "cosmyell#5986",
-    10,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "Zip#7178",
-    10,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zeus12213#1192",
-    6,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    4,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    4,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "fireblade#1541",
-    4,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    4,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "Sanvoat#4994",
-    3,
-    0,
-    "Lenda das Raids"
-   ]
-  ],
+  "hoje": [],
   "semana": [
    [
     "Cookie Pisca#5330",
