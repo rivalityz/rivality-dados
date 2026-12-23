@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T22:20:14.931Z",
+ "updatedAt": "2026-12-23T22:50:15.017Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25047,
-  "fullClears": 19863
+  "completions": 25052,
+  "fullClears": 19868
  },
  "servers": [
   {
@@ -39,31 +39,31 @@
   "hoje": [
    [
     "cosmyell#5986",
-    6,
+    7,
     0,
     "Lenda das Raids"
    ],
    [
     "Zeus12213#1192",
-    6,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "LA FLAME#1434",
-    5,
+    6,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
@@ -77,13 +77,13 @@
   "semana": [
    [
     "cosmyell#5986",
-    16,
+    17,
     0,
     "Lenda das Raids"
    ],
    [
     "Zeus12213#1192",
-    12,
+    13,
     0,
     "Mestre das Raids"
    ],
@@ -101,13 +101,13 @@
    ],
    [
     "atomz#1187",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
@@ -118,13 +118,13 @@
     "Mestre das Raids"
    ],
    [
-    "J#9375",
-    5,
+    "LA FLAME#1434",
+    6,
     0,
     "Mestre das Raids"
    ],
    [
-    "LA FLAME#1434",
+    "J#9375",
     5,
     0,
     "Mestre das Raids"
@@ -145,13 +145,13 @@
    ],
    [
     "atomz#1187",
-    3337,
+    3338,
     143,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    1961,
+    1962,
     66,
     "Mestre das Raids"
    ],
@@ -163,7 +163,7 @@
    ],
    [
     "LA FLAME#1434",
-    1495,
+    1496,
     29,
     "Mestre das Raids"
    ],
