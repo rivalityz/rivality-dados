@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T21:50:14.881Z",
+ "updatedAt": "2026-12-23T22:20:14.931Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25038,
-  "fullClears": 19854
+  "completions": 25047,
+  "fullClears": 19863
  },
  "servers": [
   {
@@ -39,13 +39,31 @@
   "hoje": [
    [
     "cosmyell#5986",
-    5,
+    6,
     0,
     "Lenda das Raids"
    ],
    [
     "Zeus12213#1192",
-    4,
+    6,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "LA FLAME#1434",
+    5,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "atomz#1187",
+    3,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    3,
     0,
     "Mestre das Raids"
    ],
@@ -54,32 +72,20 @@
     3,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    1,
-    0,
-    "Mestre das Raids"
    ]
   ],
   "semana": [
    [
     "cosmyell#5986",
-    15,
+    16,
     0,
     "Lenda das Raids"
+   ],
+   [
+    "Zeus12213#1192",
+    12,
+    0,
+    "Mestre das Raids"
    ],
    [
     "Cookie Pisca#5330",
@@ -88,14 +94,20 @@
     "Lenda das Raids"
    ],
    [
-    "Zeus12213#1192",
+    "Zip#7178",
     10,
     0,
     "Mestre das Raids"
    ],
    [
-    "Zip#7178",
-    10,
+    "atomz#1187",
+    7,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    7,
     0,
     "Mestre das Raids"
    ],
@@ -106,19 +118,13 @@
     "Mestre das Raids"
    ],
    [
-    "atomz#1187",
-    5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "J#9375",
+    5,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "LA FLAME#1434",
     5,
     0,
     "Mestre das Raids"
@@ -128,12 +134,6 @@
     4,
     0,
     "Lenda das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    3,
-    0,
-    "Mestre das Raids"
    ]
   ],
   "geral": [
@@ -145,13 +145,13 @@
    ],
    [
     "atomz#1187",
-    3335,
+    3337,
     143,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    1959,
+    1961,
     66,
     "Mestre das Raids"
    ],
@@ -163,7 +163,7 @@
    ],
    [
     "LA FLAME#1434",
-    1493,
+    1495,
     29,
     "Mestre das Raids"
    ],
