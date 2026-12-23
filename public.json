@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T02:50:12.523Z",
+ "updatedAt": "2026-12-23T03:20:12.576Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 24983,
-  "fullClears": 19799
+  "completions": 24986,
+  "fullClears": 19802
  },
  "servers": [
   {
@@ -51,7 +51,7 @@
    ],
    [
     "cosmyell#5986",
-    3,
+    4,
     0,
     "Lenda das Raids"
    ],
@@ -60,6 +60,12 @@
     3,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "Cookie Pisca#5330",
+    2,
+    0,
+    "Lenda das Raids"
    ],
    [
     "Ren#1693",
@@ -101,7 +107,7 @@
    ],
    [
     "cosmyell#5986",
-    3,
+    4,
     0,
     "Lenda das Raids"
    ],
@@ -110,6 +116,12 @@
     3,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "Cookie Pisca#5330",
+    2,
+    0,
+    "Lenda das Raids"
    ],
    [
     "Ren#1693",
