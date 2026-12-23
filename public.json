@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T05:50:12.912Z",
+ "updatedAt": "2026-12-23T06:50:12.959Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25000,
-  "fullClears": 19816
+  "completions": 25006,
+  "fullClears": 19822
  },
  "servers": [
   {
@@ -45,13 +45,13 @@
    ],
    [
     "cosmyell#5986",
-    7,
+    8,
     0,
     "Lenda das Raids"
    ],
    [
     "Cookie Pisca#5330",
-    5,
+    6,
     0,
     "Lenda das Raids"
    ],
@@ -63,13 +63,13 @@
    ],
    [
     "atomz#1187",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
@@ -86,13 +86,13 @@
     "Lenda das Raids"
    ],
    [
-    "Blasco#5469",
-    1,
+    "Sanvoat#4994",
+    2,
     0,
-    "Mestre das Raids"
+    "Lenda das Raids"
    ],
    [
-    "girls kissing#7292",
+    "Blasco#5469",
     1,
     0,
     "Mestre das Raids"
@@ -107,13 +107,13 @@
    ],
    [
     "cosmyell#5986",
-    7,
+    8,
     0,
     "Lenda das Raids"
    ],
    [
     "Cookie Pisca#5330",
-    5,
+    6,
     0,
     "Lenda das Raids"
    ],
@@ -125,13 +125,13 @@
    ],
    [
     "atomz#1187",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
@@ -148,13 +148,13 @@
     "Lenda das Raids"
    ],
    [
-    "Blasco#5469",
-    1,
+    "Sanvoat#4994",
+    2,
     0,
-    "Mestre das Raids"
+    "Lenda das Raids"
    ],
    [
-    "girls kissing#7292",
+    "Blasco#5469",
     1,
     0,
     "Mestre das Raids"
@@ -169,13 +169,13 @@
    ],
    [
     "atomz#1187",
-    3333,
+    3334,
     143,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    1957,
+    1958,
     66,
     "Mestre das Raids"
    ],
