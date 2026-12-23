@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T12:50:13.583Z",
+ "updatedAt": "2026-12-23T14:20:13.680Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25015,
-  "fullClears": 19831
+  "completions": 25016,
+  "fullClears": 19832
  },
  "servers": [
   {
@@ -74,6 +74,12 @@
     "Mestre das Raids"
    ],
    [
+    "Ren#1693",
+    4,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Zeus12213#1192",
     4,
     0,
@@ -84,12 +90,6 @@
     3,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    3,
-    0,
-    "Lenda das Raids"
    ],
    [
     "Sanvoat#4994",
@@ -136,6 +136,12 @@
     "Mestre das Raids"
    ],
    [
+    "Ren#1693",
+    4,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Zeus12213#1192",
     4,
     0,
@@ -146,12 +152,6 @@
     3,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    3,
-    0,
-    "Lenda das Raids"
    ],
    [
     "Sanvoat#4994",
