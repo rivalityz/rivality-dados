@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-23T06:50:12.959Z",
+ "updatedAt": "2026-12-23T07:50:13.074Z",
  "creator": {
   "fullClears": 1017,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25006,
-  "fullClears": 19822
+  "completions": 25009,
+  "fullClears": 19825
  },
  "servers": [
   {
@@ -51,7 +51,7 @@
    ],
    [
     "Cookie Pisca#5330",
-    6,
+    7,
     0,
     "Lenda das Raids"
    ],
@@ -80,20 +80,20 @@
     "Mestre das Raids"
    ],
    [
+    "Sanvoat#4994",
+    3,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Ren#1693",
     2,
     0,
     "Lenda das Raids"
    ],
    [
-    "Sanvoat#4994",
+    "Zeus12213#1192",
     2,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "Blasco#5469",
-    1,
     0,
     "Mestre das Raids"
    ]
@@ -113,7 +113,7 @@
    ],
    [
     "Cookie Pisca#5330",
-    6,
+    7,
     0,
     "Lenda das Raids"
    ],
@@ -142,20 +142,20 @@
     "Mestre das Raids"
    ],
    [
+    "Sanvoat#4994",
+    3,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Ren#1693",
     2,
     0,
     "Lenda das Raids"
    ],
    [
-    "Sanvoat#4994",
+    "Zeus12213#1192",
     2,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "Blasco#5469",
-    1,
     0,
     "Mestre das Raids"
    ]
