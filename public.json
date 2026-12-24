@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-24T22:15:26.323Z",
+ "updatedAt": "2026-12-24T22:21:46.363Z",
  "creator": {
   "fullClears": 1035,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25160,
-  "fullClears": 19975
+  "completions": 25161,
+  "fullClears": 19976
  },
  "servers": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "Fresh",
-   "members": 60
+   "members": 61
   },
   {
    "name": "farms",
@@ -57,7 +57,7 @@
    ],
    [
     "LA FLAME#1434",
-    1,
+    2,
     0,
     "Mestre das Raids"
    ]
@@ -113,7 +113,7 @@
    ],
    [
     "LA FLAME#1434",
-    10,
+    11,
     0,
     "Mestre das Raids"
    ],
@@ -151,7 +151,7 @@
    ],
    [
     "LA FLAME#1434",
-    1500,
+    1501,
     29,
     "Mestre das Raids"
    ],
