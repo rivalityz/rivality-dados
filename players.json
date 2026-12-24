@@ -15,7 +15,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143026228
+  "emblemsSyncedAt": 1798144826279
  },
  {
   "bungieName": "J#9375",
@@ -33,7 +33,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143034778
+  "emblemsSyncedAt": 1798144830171
  },
  {
   "bungieName": "Star#4903",
@@ -95,7 +95,7 @@
     "eq": 0
    }
   ],
-  "emblemsSyncedAt": 1798143041973
+  "emblemsSyncedAt": 1798144835510
  },
  {
   "bungieName": "atomz#1187",
@@ -109,7 +109,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143046235
+  "emblemsSyncedAt": 1798144844827
  },
  {
   "bungieName": "aycloxz#6173",
@@ -127,7 +127,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143056011
+  "emblemsSyncedAt": 1798144850708
  },
  {
   "bungieName": "zPandah#4578",
@@ -141,7 +141,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143060688
+  "emblemsSyncedAt": 1798144856835
  },
  {
   "bungieName": "girls kissing#7292",
@@ -155,13 +155,13 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143067008
+  "emblemsSyncedAt": 1798144862051
  },
  {
   "bungieName": "LA FLAME#1434",
   "membershipId": "4611686018513600232",
   "membershipType": 3,
-  "fullClears": 1499,
+  "fullClears": 1500,
   "checkpoints": 29,
   "emblems": [
    {
@@ -169,7 +169,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143076249
+  "emblemsSyncedAt": 1798144870285
  },
  {
   "bungieName": "C#0160",
@@ -239,7 +239,7 @@
     "eq": 0
    }
   ],
-  "emblemsSyncedAt": 1798143082577
+  "emblemsSyncedAt": 1798144876484
  },
  {
   "bungieName": "Zip#7178",
@@ -253,7 +253,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143088461
+  "emblemsSyncedAt": 1798144885641
  },
  {
   "bungieName": "Zeus12213#1192",
@@ -271,7 +271,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143095832
+  "emblemsSyncedAt": 1798144894326
  },
  {
   "bungieName": "yumeii#4874",
@@ -285,7 +285,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143101718
+  "emblemsSyncedAt": 1798144901982
  },
  {
   "bungieName": "Blasco#5469",
@@ -299,7 +299,7 @@
     "eq": 1
    },
    {
-    "h": "2133500863",
+    "h": "383734232",
     "eq": 1
    },
    {
@@ -312,6 +312,10 @@
    },
    {
     "h": "2133500860",
+    "eq": 0
+   },
+   {
+    "h": "2133500863",
     "eq": 0
    },
    {
@@ -339,7 +343,7 @@
     "eq": 0
    }
   ],
-  "emblemsSyncedAt": 1798143108101
+  "emblemsSyncedAt": 1798144908969
  },
  {
   "bungieName": "uremmy#2715",
@@ -357,7 +361,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143113963
+  "emblemsSyncedAt": 1798144915280
  },
  {
   "bungieName": "Metre#0916",
@@ -371,7 +375,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143118288
+  "emblemsSyncedAt": 1798144925031
  },
  {
   "bungieName": "L3tra D#3597",
@@ -389,7 +393,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143124496
+  "emblemsSyncedAt": 1798144930167
  },
  {
   "bungieName": "cosmyell#5986",
@@ -407,7 +411,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143160391
+  "emblemsSyncedAt": 1798144963971
  },
  {
   "bungieName": "Maw Wan Kell do ChuChu#2501",
@@ -429,7 +433,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143165628
+  "emblemsSyncedAt": 1798144967754
  },
  {
   "bungieName": "Mala_cabado#0249",
@@ -451,7 +455,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143172866
+  "emblemsSyncedAt": 1798144975463
  },
  {
   "bungieName": "Cookie Pisca#5330",
@@ -465,7 +469,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143179563
+  "emblemsSyncedAt": 1798144980799
  },
  {
   "bungieName": "MasterCook#0608",
@@ -487,7 +491,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143186583
+  "emblemsSyncedAt": 1798144986947
  },
  {
   "bungieName": "Eris#0330",
@@ -501,7 +505,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143190941
+  "emblemsSyncedAt": 1798144989805
  },
  {
   "bungieName": "Douglao#2398",
@@ -523,7 +527,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143197710
+  "emblemsSyncedAt": 1798144999105
  },
  {
   "bungieName": "Ren#1693",
@@ -545,7 +549,7 @@
     "eq": 1
    }
   ],
-  "emblemsSyncedAt": 1798143206462
+  "emblemsSyncedAt": 1798145005116
  },
  {
   "bungieName": "Sanvoat#4994",
@@ -643,7 +647,7 @@
     "eq": 0
    }
   ],
-  "emblemsSyncedAt": 1798143211052
+  "emblemsSyncedAt": 1798145009268
  },
  {
   "bungieName": "fireblade#1541",
@@ -673,6 +677,6 @@
     "eq": 0
    }
   ],
-  "emblemsSyncedAt": 1798143217344
+  "emblemsSyncedAt": 1798145016200
  }
 ]
