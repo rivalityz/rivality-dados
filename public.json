@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-24T05:44:29.321Z",
+ "updatedAt": "2026-12-24T06:09:29.546Z",
  "creator": {
-  "fullClears": 1022,
+  "fullClears": 1024,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25086,
-  "fullClears": 19901
+  "completions": 25098,
+  "fullClears": 19913
  },
  "servers": [
   {
@@ -39,19 +39,19 @@
   "hoje": [
    [
     "atomz#1187",
-    9,
+    12,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    9,
+    12,
     0,
     "Mestre das Raids"
    ],
    [
     "cosmyell#5986",
-    9,
+    11,
     0,
     "Lenda das Raids"
    ],
@@ -69,19 +69,19 @@
    ],
    [
     "J#9375",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "Cookie Pisca#5330",
-    3,
+    4,
     1,
     "Lenda das Raids"
    ],
@@ -101,9 +101,21 @@
   "semana": [
    [
     "cosmyell#5986",
-    19,
+    21,
     0,
     "Lenda das Raids"
+   ],
+   [
+    "atomz#1187",
+    16,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    16,
+    0,
+    "Mestre das Raids"
    ],
    [
     "Zeus12213#1192",
@@ -113,25 +125,13 @@
    ],
    [
     "Cookie Pisca#5330",
-    13,
+    14,
     1,
     "Lenda das Raids"
    ],
    [
-    "atomz#1187",
-    13,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    13,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "J#9375",
-    12,
+    13,
     0,
     "Mestre das Raids"
    ],
@@ -155,7 +155,7 @@
    ],
    [
     "Rivality#3977",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ]
@@ -169,13 +169,13 @@
    ],
    [
     "atomz#1187",
-    3343,
+    3346,
     143,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    1967,
+    1970,
     66,
     "Mestre das Raids"
    ],
@@ -193,13 +193,13 @@
    ],
    [
     "J#9375",
-    1188,
+    1189,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1022,
+    1024,
     64,
     "Mestre das Raids"
    ],
