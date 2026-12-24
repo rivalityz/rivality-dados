@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-24T16:50:25.634Z",
+ "updatedAt": "2026-12-24T17:15:25.848Z",
  "creator": {
   "fullClears": 1031,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25147,
-  "fullClears": 19962
+  "completions": 25148,
+  "fullClears": 19963
  },
  "servers": [
   {
@@ -38,64 +38,10 @@
  "leaderboard": {
   "hoje": [
    [
-    "cosmyell#5986",
-    28,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "atomz#1187",
-    19,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    19,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Rivality#3977",
-    14,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zeus12213#1192",
-    13,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    9,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "J#9375",
-    8,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "fireblade#1541",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Cookie Pisca#5330",
-    5,
     1,
-    "Lenda das Raids"
-   ],
-   [
-    "Ren#1693",
-    2,
     0,
-    "Lenda das Raids"
+    "Mestre das Raids"
    ]
   ],
   "semana": [
@@ -130,14 +76,14 @@
     "Lenda das Raids"
    ],
    [
-    "Rivality#3977",
+    "J#9375",
     14,
     0,
     "Mestre das Raids"
    ],
    [
-    "J#9375",
-    13,
+    "Rivality#3977",
+    14,
     0,
     "Mestre das Raids"
    ],
@@ -193,7 +139,7 @@
    ],
    [
     "J#9375",
-    1189,
+    1190,
     139,
     "Mestre das Raids"
    ],
