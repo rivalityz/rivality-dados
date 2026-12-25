@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-25T21:16:49.116Z",
+ "updatedAt": "2026-12-25T21:46:49.121Z",
  "creator": {
   "fullClears": 1038,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25176,
-  "fullClears": 19990
+  "completions": 25177,
+  "fullClears": 19991
  },
  "servers": [
   {
@@ -46,6 +46,12 @@
    [
     "Rivality#3977",
     2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Blasco#5469",
+    1,
     0,
     "Mestre das Raids"
    ]
