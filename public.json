@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-26T09:46:50.386Z",
+ "updatedAt": "2026-12-26T10:16:50.452Z",
  "creator": {
   "fullClears": 1047,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25221,
-  "fullClears": 20032
+  "completions": 25222,
+  "fullClears": 20033
  },
  "servers": [
   {
@@ -68,16 +68,16 @@
     "Lenda das Raids"
    ],
    [
+    "Sanvoat#4994",
+    2,
+    2,
+    "Lenda das Raids"
+   ],
+   [
     "girls kissing#7292",
     2,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "Sanvoat#4994",
-    1,
-    2,
-    "Lenda das Raids"
    ],
    [
     "Ren#1693",
