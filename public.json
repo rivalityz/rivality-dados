@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-26T11:16:50.558Z",
+ "updatedAt": "2026-12-26T11:46:50.633Z",
  "creator": {
   "fullClears": 1047,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25222,
-  "fullClears": 20033
+  "completions": 25223,
+  "fullClears": 20034
  },
  "servers": [
   {
@@ -69,7 +69,7 @@
    ],
    [
     "Sanvoat#4994",
-    2,
+    3,
     2,
     "Lenda das Raids"
    ],
