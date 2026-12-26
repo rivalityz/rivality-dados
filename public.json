@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-26T20:46:52.050Z",
+ "updatedAt": "2026-12-26T21:16:52.096Z",
  "creator": {
   "fullClears": 1054,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25256,
-  "fullClears": 20067
+  "completions": 25261,
+  "fullClears": 20072
  },
  "servers": [
   {
@@ -38,8 +38,14 @@
  "leaderboard": {
   "hoje": [
    [
+    "Zip#7178",
+    8,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "zPandah#4578",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
@@ -56,12 +62,6 @@
     "Mestre das Raids"
    ],
    [
-    "Zip#7178",
-    5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "atomz#1187",
     4,
     0,
@@ -74,6 +74,12 @@
     "Mestre das Raids"
    ],
    [
+    "cosmyell#5986",
+    1,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Ren#1693",
     1,
     0,
@@ -83,7 +89,7 @@
   "semana": [
    [
     "cosmyell#5986",
-    44,
+    45,
     1,
     "Lenda das Raids"
    ],
@@ -125,18 +131,18 @@
    ],
    [
     "Zip#7178",
-    15,
+    18,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "zPandah#4578",
+    12,
     0,
     "Mestre das Raids"
    ],
    [
     "fireblade#1541",
-    11,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
     11,
     0,
     "Mestre das Raids"
@@ -163,7 +169,7 @@
    ],
    [
     "zPandah#4578",
-    1669,
+    1670,
     436,
     "Mestre das Raids"
    ],
