@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-26T04:46:49.941Z",
+ "updatedAt": "2026-12-26T05:16:49.954Z",
  "creator": {
-  "fullClears": 1044,
+  "fullClears": 1045,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25208,
-  "fullClears": 20019
+  "completions": 25212,
+  "fullClears": 20023
  },
  "servers": [
   {
@@ -39,25 +39,25 @@
   "hoje": [
    [
     "Rivality#3977",
-    8,
+    9,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    6,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    6,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    6,
+    7,
     0,
     "Mestre das Raids"
    ],
@@ -107,25 +107,25 @@
    ],
    [
     "atomz#1187",
-    29,
+    30,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    29,
+    30,
     0,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    27,
+    28,
     0,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    26,
+    27,
     0,
     "Mestre das Raids"
    ],
@@ -169,13 +169,13 @@
    ],
    [
     "atomz#1187",
-    3359,
+    3360,
     143,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    1983,
+    1984,
     66,
     "Mestre das Raids"
    ],
@@ -193,13 +193,13 @@
    ],
    [
     "J#9375",
-    1202,
+    1203,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1044,
+    1045,
     64,
     "Mestre das Raids"
    ],
