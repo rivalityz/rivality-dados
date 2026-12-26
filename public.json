@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-26T05:16:49.954Z",
+ "updatedAt": "2026-12-26T05:46:50.019Z",
  "creator": {
   "fullClears": 1045,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25212,
-  "fullClears": 20023
+  "completions": 25213,
+  "fullClears": 20024
  },
  "servers": [
   {
@@ -63,7 +63,7 @@
    ],
    [
     "cosmyell#5986",
-    4,
+    5,
     0,
     "Lenda das Raids"
    ],
@@ -101,7 +101,7 @@
   "semana": [
    [
     "cosmyell#5986",
-    42,
+    43,
     1,
     "Lenda das Raids"
    ],
