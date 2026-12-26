@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-26T07:46:50.225Z",
+ "updatedAt": "2026-12-26T08:16:50.288Z",
  "creator": {
   "fullClears": 1047,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 26,
   "servers": 6,
-  "completions": 25220,
-  "fullClears": 20031
+  "completions": 25221,
+  "fullClears": 20032
  },
  "servers": [
   {
@@ -74,6 +74,12 @@
     "Mestre das Raids"
    ],
    [
+    "Sanvoat#4994",
+    1,
+    2,
+    "Lenda das Raids"
+   ],
+   [
     "Ren#1693",
     1,
     1,
@@ -90,12 +96,6 @@
     1,
     0,
     "Guardião Iniciado"
-   ],
-   [
-    "Sanvoat#4994",
-    0,
-    2,
-    "Lenda das Raids"
    ]
   ],
   "semana": [
