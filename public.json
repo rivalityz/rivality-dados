@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-26T16:46:51.476Z",
+ "updatedAt": "2026-12-26T17:16:51.681Z",
  "creator": {
   "fullClears": 1048,
   "checkpoints": 64,
@@ -36,68 +36,7 @@
   }
  ],
  "leaderboard": {
-  "hoje": [
-   [
-    "Rivality#3977",
-    12,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    9,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    9,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "cosmyell#5986",
-    6,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "Sanvoat#4994",
-    3,
-    2,
-    "Lenda das Raids"
-   ],
-   [
-    "girls kissing#7292",
-    2,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    1,
-    1,
-    "Lenda das Raids"
-   ],
-   [
-    "Blasco#5469",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Cookie Pisca#5330",
-    1,
-    0,
-    "Lenda das Raids"
-   ]
-  ],
+  "hoje": [],
   "semana": [
    [
     "cosmyell#5986",
