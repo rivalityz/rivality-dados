@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-26T23:16:52.432Z",
+ "updatedAt": "2026-12-26T23:46:52.462Z",
  "creator": {
   "fullClears": 1054,
   "checkpoints": 64,
@@ -8,10 +8,10 @@
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 26,
+  "players": 27,
   "servers": 6,
-  "completions": 25277,
-  "fullClears": 20088
+  "completions": 25305,
+  "fullClears": 20107
  },
  "servers": [
   {
@@ -39,7 +39,7 @@
   "hoje": [
    [
     "Zip#7178",
-    20,
+    21,
     0,
     "Mestre das Raids"
    ],
@@ -69,9 +69,9 @@
    ],
    [
     "cosmyell#5986",
-    2,
+    4,
     0,
-    "Lenda das Raids"
+    "Mestre das Raids"
    ],
    [
     "Ren#1693",
@@ -84,14 +84,20 @@
     2,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "zendetwitch#7323",
+    1,
+    0,
+    "Caçador de Raids"
    ]
   ],
   "semana": [
    [
     "cosmyell#5986",
-    46,
+    48,
     1,
-    "Lenda das Raids"
+    "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
@@ -113,7 +119,7 @@
    ],
    [
     "Zip#7178",
-    30,
+    31,
     0,
     "Mestre das Raids"
    ],
