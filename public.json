@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-27T18:12:45.113Z",
+ "updatedAt": "2026-12-27T18:42:45.146Z",
  "creator": {
   "fullClears": 1065,
   "checkpoints": 64,
@@ -8,10 +8,10 @@
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 28,
+  "players": 29,
   "servers": 6,
-  "completions": 26606,
-  "fullClears": 20789
+  "completions": 31503,
+  "fullClears": 25585
  },
  "servers": [
   {
@@ -63,6 +63,12 @@
     "Mestre das Raids"
    ],
    [
+    "Yuu#0404",
+    43,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "Zip#7178",
     34,
     0,
@@ -91,15 +97,15 @@
     14,
     1,
     "Lenda das Raids"
-   ],
-   [
-    "zPandah#4578",
-    14,
-    0,
-    "Mestre das Raids"
    ]
   ],
   "geral": [
+   [
+    "Yuu#0404",
+    4796,
+    101,
+    "Mestre das Raids"
+   ],
    [
     "atomz#1187",
     3373,
@@ -152,12 +158,6 @@
     "yumeii#4874",
     764,
     184,
-    "Mestre das Raids"
-   ],
-   [
-    "α#3159",
-    638,
-    619,
     "Mestre das Raids"
    ]
   ]
