@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-27T01:18:08.325Z",
+ "updatedAt": "2026-12-27T01:47:43.279Z",
  "creator": {
   "fullClears": 1056,
   "checkpoints": 64,
@@ -10,13 +10,13 @@
  "stats": {
   "players": 28,
   "servers": 6,
-  "completions": 26570,
-  "fullClears": 20753
+  "completions": 26571,
+  "fullClears": 20754
  },
  "servers": [
   {
    "name": "Destiny 1 Brasil XBOX",
-   "members": 1098
+   "members": 1097
   },
   {
    "name": "Poke Night",
@@ -74,16 +74,16 @@
     "Mestre das Raids"
    ],
    [
+    "Ren#1693",
+    3,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Zeus12213#1192",
     3,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    2,
-    0,
-    "Lenda das Raids"
    ],
    [
     "zendetwitch#7323",
@@ -149,7 +149,7 @@
    ],
    [
     "Ren#1693",
-    11,
+    12,
     1,
     "Lenda das Raids"
    ]
