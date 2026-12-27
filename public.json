@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-27T20:12:45.326Z",
+ "updatedAt": "2026-12-27T20:25:44.749Z",
  "creator": {
   "fullClears": 1065,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31515,
-  "fullClears": 25597
+  "completions": 31520,
+  "fullClears": 25602
  },
  "servers": [
   {
@@ -39,31 +39,31 @@
   "hoje": [
    [
     "atomz#1187",
-    2,
+    3,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    2,
+    3,
     0,
     "Mestre das Raids"
    ],
    [
     "cosmyell#5986",
-    2,
+    3,
     0,
     "Mestre das Raids"
    ],
    [
     "uremmy#2715",
-    2,
+    3,
     0,
     "Mestre das Raids"
    ],
    [
     "Yuu#0404",
-    2,
+    3,
     0,
     "Mestre das Raids"
    ],
@@ -83,13 +83,13 @@
   "semana": [
    [
     "cosmyell#5986",
-    55,
+    56,
     1,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    48,
+    49,
     0,
     "Mestre das Raids"
    ],
@@ -101,13 +101,13 @@
    ],
    [
     "atomz#1187",
-    45,
+    46,
     0,
     "Mestre das Raids"
    ],
    [
     "Yuu#0404",
-    45,
+    46,
     0,
     "Mestre das Raids"
    ],
@@ -145,13 +145,13 @@
   "geral": [
    [
     "Yuu#0404",
-    4798,
+    4799,
     101,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3375,
+    3376,
     143,
     "Mestre das Raids"
    ],
@@ -163,7 +163,7 @@
    ],
    [
     "aycloxz#6173",
-    2002,
+    2003,
     66,
     "Mestre das Raids"
    ],
@@ -193,7 +193,7 @@
    ],
    [
     "uremmy#2715",
-    779,
+    780,
     587,
     "Mestre das Raids"
    ],
