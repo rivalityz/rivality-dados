@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-27T16:42:45.030Z",
+ "updatedAt": "2026-12-27T17:12:45.052Z",
  "creator": {
   "fullClears": 1065,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 28,
   "servers": 6,
-  "completions": 26605,
-  "fullClears": 20788
+  "completions": 26606,
+  "fullClears": 20789
  },
  "servers": [
   {
@@ -36,68 +36,7 @@
   }
  ],
  "leaderboard": {
-  "hoje": [
-   [
-    "Zip#7178",
-    24,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Rivality#3977",
-    17,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    14,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    11,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "zPandah#4578",
-    10,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "cosmyell#5986",
-    9,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zeus12213#1192",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    5,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "fireblade#1541",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "zendetwitch#7323",
-    1,
-    0,
-    "Caçador de Raids"
-   ]
-  ],
+  "hoje": [],
   "semana": [
    [
     "cosmyell#5986",
