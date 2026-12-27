@@ -1,22 +1,22 @@
 {
  "sample": false,
- "updatedAt": "2026-12-27T00:16:52.525Z",
+ "updatedAt": "2026-12-27T00:49:57.670Z",
  "creator": {
-  "fullClears": 1055,
+  "fullClears": 1056,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
  },
  "stats": {
-  "players": 27,
+  "players": 28,
   "servers": 6,
-  "completions": 25309,
-  "fullClears": 20111
+  "completions": 26570,
+  "fullClears": 20753
  },
  "servers": [
   {
    "name": "Destiny 1 Brasil XBOX",
-   "members": 1100
+   "members": 1098
   },
   {
    "name": "Poke Night",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Fresh",
-   "members": 61
+   "members": 63
   },
   {
    "name": "farms",
@@ -39,7 +39,7 @@
   "hoje": [
    [
     "Zip#7178",
-    23,
+    24,
     0,
     "Mestre das Raids"
    ],
@@ -51,7 +51,7 @@
    ],
    [
     "Rivality#3977",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
@@ -63,7 +63,7 @@
    ],
    [
     "cosmyell#5986",
-    5,
+    6,
     0,
     "Mestre das Raids"
    ],
@@ -74,16 +74,16 @@
     "Mestre das Raids"
    ],
    [
+    "Zeus12213#1192",
+    3,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "Ren#1693",
     2,
     0,
     "Lenda das Raids"
-   ],
-   [
-    "Zeus12213#1192",
-    2,
-    0,
-    "Mestre das Raids"
    ],
    [
     "zendetwitch#7323",
@@ -95,18 +95,18 @@
   "semana": [
    [
     "cosmyell#5986",
-    49,
+    50,
     1,
     "Mestre das Raids"
    ],
    [
-    "aycloxz#6173",
-    38,
+    "Rivality#3977",
+    39,
     0,
     "Mestre das Raids"
    ],
    [
-    "Rivality#3977",
+    "aycloxz#6173",
     38,
     0,
     "Mestre das Raids"
@@ -119,7 +119,7 @@
    ],
    [
     "Zip#7178",
-    33,
+    34,
     0,
     "Mestre das Raids"
    ],
@@ -131,7 +131,7 @@
    ],
    [
     "Zeus12213#1192",
-    21,
+    22,
     0,
     "Mestre das Raids"
    ],
@@ -193,7 +193,7 @@
    ],
    [
     "Rivality#3977",
-    1055,
+    1056,
     64,
     "Mestre das Raids"
    ],
@@ -210,9 +210,9 @@
     "Mestre das Raids"
    ],
    [
-    "Star#4903",
-    628,
-    58,
+    "α#3159",
+    638,
+    619,
     "Mestre das Raids"
    ]
   ]
