@@ -4,711 +4,195 @@
   "membershipId": "4611686018472909419",
   "membershipType": 1,
   "fullClears": 1056,
-  "checkpoints": 64,
-  "emblems": [
-   {
-    "h": "1935440663",
-    "eq": 1
-   },
-   {
-    "h": "165005424",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333367903
+  "checkpoints": 64
  },
  {
   "bungieName": "J#9375",
   "membershipId": "4611686018459243760",
   "membershipType": 1,
   "fullClears": 1203,
-  "checkpoints": 139,
-  "emblems": [
-   {
-    "h": "1935440663",
-    "eq": 1
-   },
-   {
-    "h": "1885107795",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333371179
+  "checkpoints": 139
  },
  {
   "bungieName": "Star#4903",
   "membershipId": "4611686018441496925",
   "membershipType": 1,
   "fullClears": 628,
-  "checkpoints": 58,
-  "emblems": [
-   {
-    "h": "4182480233",
-    "eq": 1
-   },
-   {
-    "h": "3735294184",
-    "eq": 1
-   },
-   {
-    "h": "4133455815",
-    "eq": 0
-   },
-   {
-    "h": "3605490923",
-    "eq": 0
-   },
-   {
-    "h": "181783009",
-    "eq": 0
-   },
-   {
-    "h": "3970180841",
-    "eq": 0
-   },
-   {
-    "h": "3605490918",
-    "eq": 0
-   },
-   {
-    "h": "4150233522",
-    "eq": 0
-   },
-   {
-    "h": "3986958425",
-    "eq": 0
-   },
-   {
-    "h": "3986958424",
-    "eq": 0
-   },
-   {
-    "h": "3012879307",
-    "eq": 0
-   },
-   {
-    "h": "4011836824",
-    "eq": 0
-   },
-   {
-    "h": "1179310697",
-    "eq": 0
-   }
-  ],
-  "emblemsSyncedAt": 1798333381053
+  "checkpoints": 58
  },
  {
   "bungieName": "atomz#1187",
   "membershipId": "4611686018536652590",
   "membershipType": 3,
   "fullClears": 3366,
-  "checkpoints": 143,
-  "emblems": [
-   {
-    "h": "4167011107",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333391997
+  "checkpoints": 143
  },
  {
   "bungieName": "aycloxz#6173",
   "membershipId": "4611686018447957458",
   "membershipType": 1,
   "fullClears": 1992,
-  "checkpoints": 66,
-  "emblems": [
-   {
-    "h": "3970180847",
-    "eq": 1
-   },
-   {
-    "h": "1935440656",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333406276
+  "checkpoints": 66
  },
  {
   "bungieName": "zPandah#4578",
   "membershipId": "4611686018509757249",
   "membershipType": 3,
   "fullClears": 1672,
-  "checkpoints": 436,
-  "emblems": [
-   {
-    "h": "2847579025",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333413064
+  "checkpoints": 436
  },
  {
   "bungieName": "girls kissing#7292",
   "membershipId": "4611686018537410471",
   "membershipType": 3,
   "fullClears": 3367,
-  "checkpoints": 8,
-  "emblems": [
-   {
-    "h": "3919847958",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333417982
+  "checkpoints": 8
  },
  {
   "bungieName": "LA FLAME#1434",
   "membershipId": "4611686018513600232",
   "membershipType": 3,
   "fullClears": 1501,
-  "checkpoints": 29,
-  "emblems": [
-   {
-    "h": "3228576710",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333421637
+  "checkpoints": 29
  },
  {
   "bungieName": "C#0160",
   "membershipId": "4611686018486320068",
   "membershipType": 2,
   "fullClears": 88,
-  "checkpoints": 60,
-  "emblems": [
-   {
-    "h": "165005424",
-    "eq": 1
-   },
-   {
-    "h": "2979324132",
-    "eq": 1
-   },
-   {
-    "h": "1179310693",
-    "eq": 1
-   },
-   {
-    "h": "1788892385",
-    "eq": 0
-   },
-   {
-    "h": "4099900663",
-    "eq": 0
-   },
-   {
-    "h": "1179310688",
-    "eq": 0
-   },
-   {
-    "h": "3639046095",
-    "eq": 0
-   },
-   {
-    "h": "215338183",
-    "eq": 0
-   },
-   {
-    "h": "1935440663",
-    "eq": 0
-   },
-   {
-    "h": "2979324130",
-    "eq": 0
-   },
-   {
-    "h": "3888032091",
-    "eq": 0
-   },
-   {
-    "h": "3063212164",
-    "eq": 0
-   },
-   {
-    "h": "690263482",
-    "eq": 0
-   },
-   {
-    "h": "165005426",
-    "eq": 0
-   },
-   {
-    "h": "4133455814",
-    "eq": 0
-   }
-  ],
-  "emblemsSyncedAt": 1798333427637
+  "checkpoints": 60
  },
  {
   "bungieName": "Zip#7178",
   "membershipId": "4611686018516757223",
   "membershipType": 3,
   "fullClears": 589,
-  "checkpoints": 53,
-  "emblems": [
-   {
-    "h": "2133500854",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333435409
+  "checkpoints": 53
  },
  {
   "bungieName": "Zeus12213#1192",
   "membershipId": "4611686018447523840",
   "membershipType": 2,
   "fullClears": 500,
-  "checkpoints": 244,
-  "emblems": [
-   {
-    "h": "4181232540",
-    "eq": 1
-   },
-   {
-    "h": "842157716",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333441100
+  "checkpoints": 244
  },
  {
   "bungieName": "yumeii#4874",
   "membershipId": "4611686018494684333",
   "membershipType": 2,
   "fullClears": 764,
-  "checkpoints": 184,
-  "emblems": [
-   {
-    "h": "3029657016",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333447827
+  "checkpoints": 184
  },
  {
   "bungieName": "Blasco#5469",
   "membershipId": "4611686018439471455",
   "membershipType": 2,
   "fullClears": 518,
-  "checkpoints": 549,
-  "emblems": [
-   {
-    "h": "3228576710",
-    "eq": 1
-   },
-   {
-    "h": "2133500863",
-    "eq": 1
-   },
-   {
-    "h": "3886292685",
-    "eq": 1
-   },
-   {
-    "h": "3953403253",
-    "eq": 0
-   },
-   {
-    "h": "2133500860",
-    "eq": 0
-   },
-   {
-    "h": "298334060",
-    "eq": 0
-   },
-   {
-    "h": "1949951626",
-    "eq": 0
-   },
-   {
-    "h": "2010554578",
-    "eq": 0
-   },
-   {
-    "h": "1907674139",
-    "eq": 0
-   },
-   {
-    "h": "3622268510",
-    "eq": 0
-   },
-   {
-    "h": "3936625538",
-    "eq": 0
-   }
-  ],
-  "emblemsSyncedAt": 1798333458087
+  "checkpoints": 549
  },
  {
   "bungieName": "uremmy#2715",
   "membershipId": "4611686018462927610",
   "membershipType": 2,
   "fullClears": 777,
-  "checkpoints": 587,
-  "emblems": [
-   {
-    "h": "4099900670",
-    "eq": 1
-   },
-   {
-    "h": "4182480233",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333468049
+  "checkpoints": 587
  },
  {
   "bungieName": "Metre#0916",
   "membershipId": "4611686018432126357",
   "membershipType": 1,
   "fullClears": 106,
-  "checkpoints": 32,
-  "emblems": [
-   {
-    "h": "1940590816",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333474995
+  "checkpoints": 32
  },
  {
   "bungieName": "L3tra D#3597",
   "membershipId": "4611686018540595645",
   "membershipType": 1,
   "fullClears": 254,
-  "checkpoints": 237,
-  "emblems": [
-   {
-    "h": "4183788693",
-    "eq": 1
-   },
-   {
-    "h": "3282118732",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333480661
+  "checkpoints": 237
  },
  {
   "bungieName": "cosmyell#5986",
   "membershipId": "4611686018558437539",
   "membershipType": 3,
   "fullClears": 302,
-  "checkpoints": 4,
-  "emblems": [
-   {
-    "h": "2979324128",
-    "eq": 1
-   },
-   {
-    "h": "3338748564",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333515114
+  "checkpoints": 4
  },
  {
   "bungieName": "Maw Wan Kell do ChuChu#2501",
   "membershipId": "4611686018492689526",
   "membershipType": 1,
   "fullClears": 46,
-  "checkpoints": 34,
-  "emblems": [
-   {
-    "h": "4133455808",
-    "eq": 1
-   },
-   {
-    "h": "787024996",
-    "eq": 1
-   },
-   {
-    "h": "185321778",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333528137
+  "checkpoints": 34
  },
  {
   "bungieName": "Mala_cabado#0249",
   "membershipId": "4611686018517741628",
   "membershipType": 3,
   "fullClears": 14,
-  "checkpoints": 21,
-  "emblems": [
-   {
-    "h": "185321779",
-    "eq": 1
-   },
-   {
-    "h": "1907674139",
-    "eq": 1
-   },
-   {
-    "h": "1907674137",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333541804
+  "checkpoints": 21
  },
  {
   "bungieName": "Cookie Pisca#5330",
   "membershipId": "4611686018556203917",
   "membershipType": 3,
   "fullClears": 177,
-  "checkpoints": 156,
-  "emblems": [
-   {
-    "h": "3903070390",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333547506
+  "checkpoints": 156
  },
  {
   "bungieName": "MasterCook#0608",
   "membershipId": "4611686018533972111",
   "membershipType": 3,
   "fullClears": 11,
-  "checkpoints": 2,
-  "emblems": [
-   {
-    "h": "723818653",
-    "eq": 1
-   },
-   {
-    "h": "1907674139",
-    "eq": 1
-   },
-   {
-    "h": "1907674137",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333554217
+  "checkpoints": 2
  },
  {
   "bungieName": "Eris#0330",
   "membershipId": "4611686018480687029",
   "membershipType": 3,
   "fullClears": 331,
-  "checkpoints": 205,
-  "emblems": [
-   {
-    "h": "2979324134",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798333557701
+  "checkpoints": 205
  },
  {
   "bungieName": "Douglao#2398",
   "membershipId": "4611686018442896898",
   "membershipType": 2,
   "fullClears": 30,
-  "checkpoints": 146,
-  "emblems": [
-   {
-    "h": "3953403255",
-    "eq": 1
-   },
-   {
-    "h": "2331063861",
-    "eq": 1
-   },
-   {
-    "h": "3597022727",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798332503972
+  "checkpoints": 146
  },
  {
   "bungieName": "Ren#1693",
   "membershipId": "4611686018472914713",
   "membershipType": 3,
-  "fullClears": 259,
-  "checkpoints": 298,
-  "emblems": [
-   {
-    "h": "3888032091",
-    "eq": 1
-   },
-   {
-    "h": "2847579024",
-    "eq": 1
-   },
-   {
-    "h": "908153540",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798332515528
+  "fullClears": 260,
+  "checkpoints": 298
  },
  {
   "bungieName": "Sanvoat#4994",
   "membershipId": "4611686018471801429",
   "membershipType": 2,
   "fullClears": 204,
-  "checkpoints": 1218,
-  "emblems": [
-   {
-    "h": "4183788693",
-    "eq": 1
-   },
-   {
-    "h": "2962546549",
-    "eq": 1
-   },
-   {
-    "h": "19962737",
-    "eq": 1
-   },
-   {
-    "h": "2962546553",
-    "eq": 0
-   },
-   {
-    "h": "2565108501",
-    "eq": 0
-   },
-   {
-    "h": "2770607179",
-    "eq": 0
-   },
-   {
-    "h": "1983519830",
-    "eq": 0
-   },
-   {
-    "h": "1074462696",
-    "eq": 0
-   },
-   {
-    "h": "2420153991",
-    "eq": 0
-   },
-   {
-    "h": "532530781",
-    "eq": 0
-   },
-   {
-    "h": "2029506313",
-    "eq": 0
-   },
-   {
-    "h": "2071635915",
-    "eq": 0
-   },
-   {
-    "h": "2790542799",
-    "eq": 0
-   },
-   {
-    "h": "4261480750",
-    "eq": 0
-   },
-   {
-    "h": "2071635914",
-    "eq": 0
-   },
-   {
-    "h": "3931192718",
-    "eq": 0
-   },
-   {
-    "h": "1595521942",
-    "eq": 0
-   },
-   {
-    "h": "1230660644",
-    "eq": 0
-   },
-   {
-    "h": "185321778",
-    "eq": 0
-   },
-   {
-    "h": "707041066",
-    "eq": 0
-   },
-   {
-    "h": "2979324138",
-    "eq": 0
-   },
-   {
-    "h": "3992231360",
-    "eq": 0
-   }
-  ],
-  "emblemsSyncedAt": 1798332519920
+  "checkpoints": 1218
  },
  {
   "bungieName": "fireblade#1541",
   "membershipId": "4611686018449841205",
   "membershipType": 2,
   "fullClears": 344,
-  "checkpoints": 216,
-  "emblems": [
-   {
-    "h": "2484637936",
-    "eq": 1
-   },
-   {
-    "h": "3136552545",
-    "eq": 1
-   },
-   {
-    "h": "298334061",
-    "eq": 0
-   },
-   {
-    "h": "2276139503",
-    "eq": 0
-   },
-   {
-    "h": "2484637939",
-    "eq": 0
-   }
-  ],
-  "emblemsSyncedAt": 1798332534778
+  "checkpoints": 216
  },
  {
   "bungieName": "zendetwitch#7323",
   "membershipId": "4611686018557147485",
   "membershipType": 3,
   "fullClears": 16,
-  "checkpoints": 9,
-  "emblems": [
-   {
-    "h": "3888032083",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798332539287
+  "checkpoints": 9
  },
  {
   "bungieName": "α#3159",
   "membershipId": "4611686018477197399",
   "membershipType": 3,
   "fullClears": 638,
-  "checkpoints": 619,
-  "emblems": [
-   {
-    "h": "165005424",
-    "eq": 1
-   },
-   {
-    "h": "4099900671",
-    "eq": 1
-   },
-   {
-    "h": "3953403262",
-    "eq": 1
-   }
-  ],
-  "emblemsSyncedAt": 1798334110830
+  "checkpoints": 619
  }
 ]
