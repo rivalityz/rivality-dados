@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-27T15:42:44.852Z",
+ "updatedAt": "2026-12-27T16:12:44.935Z",
  "creator": {
   "fullClears": 1065,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 28,
   "servers": 6,
-  "completions": 26604,
-  "fullClears": 20787
+  "completions": 26605,
+  "fullClears": 20788
  },
  "servers": [
   {
@@ -84,6 +84,12 @@
     5,
     0,
     "Lenda das Raids"
+   ],
+   [
+    "fireblade#1541",
+    1,
+    0,
+    "Mestre das Raids"
    ],
    [
     "zendetwitch#7323",
