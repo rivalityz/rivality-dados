@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-27T03:42:43.635Z",
+ "updatedAt": "2026-12-27T04:12:43.696Z",
  "creator": {
   "fullClears": 1061,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 28,
   "servers": 6,
-  "completions": 26587,
-  "fullClears": 20770
+  "completions": 26590,
+  "fullClears": 20773
  },
  "servers": [
   {
@@ -51,7 +51,7 @@
    ],
    [
     "aycloxz#6173",
-    10,
+    11,
     0,
     "Mestre das Raids"
    ],
@@ -63,18 +63,18 @@
    ],
    [
     "atomz#1187",
+    8,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zeus12213#1192",
     7,
     0,
     "Mestre das Raids"
    ],
    [
     "cosmyell#5986",
-    6,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zeus12213#1192",
     6,
     0,
     "Mestre das Raids"
@@ -107,13 +107,13 @@
    ],
    [
     "aycloxz#6173",
-    42,
+    43,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    39,
+    40,
     0,
     "Mestre das Raids"
    ],
@@ -131,7 +131,7 @@
    ],
    [
     "Zeus12213#1192",
-    25,
+    26,
     0,
     "Mestre das Raids"
    ],
@@ -157,7 +157,7 @@
   "geral": [
    [
     "atomz#1187",
-    3369,
+    3370,
     143,
     "Mestre das Raids"
    ],
@@ -169,7 +169,7 @@
    ],
    [
     "aycloxz#6173",
-    1996,
+    1997,
     66,
     "Mestre das Raids"
    ],
