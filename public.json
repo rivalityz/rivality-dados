@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-27T21:20:45.277Z",
+ "updatedAt": "2026-12-27T21:50:45.296Z",
  "creator": {
   "fullClears": 1065,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31532,
-  "fullClears": 25613
+  "completions": 31543,
+  "fullClears": 25624
  },
  "servers": [
   {
@@ -39,37 +39,37 @@
   "hoje": [
    [
     "atomz#1187",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "cosmyell#5986",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "uremmy#2715",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "Yuu#0404",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
    [
     "girls kissing#7292",
-    1,
+    2,
     0,
     "Mestre das Raids"
    ],
@@ -95,30 +95,30 @@
   "semana": [
    [
     "cosmyell#5986",
-    58,
+    60,
     1,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    51,
+    53,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    48,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Rivality#3977",
-    48,
+    50,
     0,
     "Mestre das Raids"
    ],
    [
     "Yuu#0404",
+    50,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Rivality#3977",
     48,
     0,
     "Mestre das Raids"
@@ -157,25 +157,25 @@
   "geral": [
    [
     "Yuu#0404",
-    4801,
+    4803,
     101,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3378,
+    3380,
     143,
     "Mestre das Raids"
    ],
    [
     "girls kissing#7292",
-    3368,
+    3369,
     8,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    2005,
+    2007,
     66,
     "Mestre das Raids"
    ],
@@ -205,7 +205,7 @@
    ],
    [
     "uremmy#2715",
-    782,
+    784,
     587,
     "Mestre das Raids"
    ],
