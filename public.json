@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-28T02:50:45.761Z",
+ "updatedAt": "2026-12-28T03:20:45.803Z",
  "creator": {
   "fullClears": 1065,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31577,
-  "fullClears": 25655
+  "completions": 31581,
+  "fullClears": 25659
  },
  "servers": [
   {
@@ -39,7 +39,13 @@
   "hoje": [
    [
     "Zip#7178",
-    18,
+    20,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "uremmy#2715",
+    9,
     0,
     "Mestre das Raids"
    ],
@@ -68,14 +74,8 @@
     "Mestre das Raids"
    ],
    [
-    "uremmy#2715",
-    8,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "Yuu#0404",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
@@ -113,7 +113,7 @@
    ],
    [
     "Zip#7178",
-    52,
+    54,
     0,
     "Mestre das Raids"
    ],
@@ -125,7 +125,7 @@
    ],
    [
     "Yuu#0404",
-    50,
+    51,
     0,
     "Mestre das Raids"
    ],
@@ -163,7 +163,7 @@
   "geral": [
    [
     "Yuu#0404",
-    4803,
+    4804,
     101,
     "Mestre das Raids"
    ],
@@ -211,7 +211,7 @@
    ],
    [
     "uremmy#2715",
-    785,
+    786,
     587,
     "Mestre das Raids"
    ],
