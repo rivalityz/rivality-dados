@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-28T06:50:46.178Z",
+ "updatedAt": "2026-12-28T07:20:46.242Z",
  "creator": {
   "fullClears": 1067,
   "checkpoints": 64,
@@ -10,7 +10,7 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31623,
+  "completions": 31624,
   "fullClears": 25701
  },
  "servers": [
@@ -82,7 +82,7 @@
    [
     "Ren#1693",
     4,
-    0,
+    1,
     "Lenda das Raids"
    ],
    [
@@ -148,13 +148,13 @@
     "Mestre das Raids"
    ],
    [
-    "Cookie Pisca#5330",
+    "Ren#1693",
     18,
-    1,
+    2,
     "Lenda das Raids"
    ],
    [
-    "Ren#1693",
+    "Cookie Pisca#5330",
     18,
     1,
     "Lenda das Raids"
