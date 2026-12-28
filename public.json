@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-28T02:20:45.746Z",
+ "updatedAt": "2026-12-28T02:50:45.761Z",
  "creator": {
   "fullClears": 1065,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31566,
-  "fullClears": 25644
+  "completions": 31577,
+  "fullClears": 25655
  },
  "servers": [
   {
@@ -39,7 +39,25 @@
   "hoje": [
    [
     "Zip#7178",
-    12,
+    18,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "atomz#1187",
+    8,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    8,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "cosmyell#5986",
+    8,
     0,
     "Mestre das Raids"
    ],
@@ -50,26 +68,8 @@
     "Mestre das Raids"
    ],
    [
-    "atomz#1187",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "cosmyell#5986",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "uremmy#2715",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
@@ -81,7 +81,7 @@
    ],
    [
     "Ren#1693",
-    2,
+    3,
     0,
     "Lenda das Raids"
    ],
@@ -101,19 +101,25 @@
   "semana": [
    [
     "cosmyell#5986",
-    60,
+    61,
     1,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    53,
+    54,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zip#7178",
+    52,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    50,
+    51,
     0,
     "Mestre das Raids"
    ],
@@ -126,12 +132,6 @@
    [
     "Rivality#3977",
     48,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zip#7178",
-    46,
     0,
     "Mestre das Raids"
    ],
@@ -155,7 +155,7 @@
    ],
    [
     "Ren#1693",
-    16,
+    17,
     1,
     "Lenda das Raids"
    ]
@@ -169,7 +169,7 @@
    ],
    [
     "atomz#1187",
-    3380,
+    3381,
     143,
     "Mestre das Raids"
    ],
@@ -181,7 +181,7 @@
    ],
    [
     "aycloxz#6173",
-    2007,
+    2008,
     66,
     "Mestre das Raids"
    ],
@@ -211,7 +211,7 @@
    ],
    [
     "uremmy#2715",
-    784,
+    785,
     587,
     "Mestre das Raids"
    ],
