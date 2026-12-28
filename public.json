@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-28T20:50:47.541Z",
+ "updatedAt": "2026-12-28T21:20:47.611Z",
  "creator": {
   "fullClears": 1067,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31646,
-  "fullClears": 25721
+  "completions": 31647,
+  "fullClears": 25722
  },
  "servers": [
   {
@@ -69,6 +69,12 @@
    ],
    [
     "Blasco#5469",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "LA FLAME#1434",
     1,
     0,
     "Mestre das Raids"
@@ -169,7 +175,7 @@
    ],
    [
     "LA FLAME#1434",
-    1501,
+    1502,
     29,
     "Mestre das Raids"
    ],
