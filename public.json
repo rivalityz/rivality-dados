@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-29T01:50:49.079Z",
+ "updatedAt": "2026-12-29T02:20:49.138Z",
  "creator": {
   "fullClears": 1067,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31668,
-  "fullClears": 25742
+  "completions": 31669,
+  "fullClears": 25743
  },
  "servers": [
   {
@@ -80,6 +80,12 @@
     "Mestre das Raids"
    ],
    [
+    "Blasco#5469",
+    2,
+    1,
+    "Mestre das Raids"
+   ],
+   [
     "Ren#1693",
     2,
     0,
@@ -90,12 +96,6 @@
     2,
     0,
     "Caçador de Raids"
-   ],
-   [
-    "zPandah#4578",
-    2,
-    0,
-    "Mestre das Raids"
    ]
   ],
   "semana": [
