@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-29T02:20:49.138Z",
+ "updatedAt": "2026-12-29T02:50:49.182Z",
  "creator": {
   "fullClears": 1067,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31669,
-  "fullClears": 25743
+  "completions": 31675,
+  "fullClears": 25749
  },
  "servers": [
   {
@@ -39,7 +39,7 @@
   "hoje": [
    [
     "cosmyell#5986",
-    6,
+    7,
     0,
     "Mestre das Raids"
    ],
@@ -51,31 +51,31 @@
    ],
    [
     "atomz#1187",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "uremmy#2715",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "Yuu#0404",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "Zeus12213#1192",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
@@ -101,18 +101,24 @@
   "semana": [
    [
     "cosmyell#5986",
-    69,
+    70,
     1,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    65,
+    66,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
+    63,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Yuu#0404",
     62,
     0,
     "Mestre das Raids"
@@ -124,12 +130,6 @@
     "Mestre das Raids"
    ],
    [
-    "Yuu#0404",
-    61,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "Rivality#3977",
     50,
     0,
@@ -137,7 +137,7 @@
    ],
    [
     "Zeus12213#1192",
-    29,
+    30,
     0,
     "Mestre das Raids"
    ],
@@ -155,7 +155,7 @@
    ],
    [
     "uremmy#2715",
-    20,
+    21,
     0,
     "Mestre das Raids"
    ]
@@ -163,13 +163,13 @@
   "geral": [
    [
     "Yuu#0404",
-    4814,
+    4815,
     101,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3392,
+    3393,
     143,
     "Mestre das Raids"
    ],
@@ -181,7 +181,7 @@
    ],
    [
     "aycloxz#6173",
-    2019,
+    2020,
     66,
     "Mestre das Raids"
    ],
@@ -211,7 +211,7 @@
    ],
    [
     "uremmy#2715",
-    796,
+    797,
     587,
     "Mestre das Raids"
    ],
