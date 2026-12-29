@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-29T22:50:53.725Z",
+ "updatedAt": "2026-12-29T23:20:53.751Z",
  "creator": {
   "fullClears": 1067,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31739,
-  "fullClears": 25812
+  "completions": 31741,
+  "fullClears": 25814
  },
  "servers": [
   {
@@ -63,9 +63,15 @@
    ],
    [
     "Ren#1693",
-    1,
+    2,
     0,
     "Lenda das Raids"
+   ],
+   [
+    "Zip#7178",
+    2,
+    0,
+    "Mestre das Raids"
    ],
    [
     "Yuu#0404",
@@ -75,12 +81,6 @@
    ],
    [
     "Zeus12213#1192",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zip#7178",
     1,
     0,
     "Mestre das Raids"
@@ -113,9 +113,15 @@
    ],
    [
     "Ren#1693",
-    1,
+    2,
     0,
     "Lenda das Raids"
+   ],
+   [
+    "Zip#7178",
+    2,
+    0,
+    "Mestre das Raids"
    ],
    [
     "Yuu#0404",
@@ -125,12 +131,6 @@
    ],
    [
     "Zeus12213#1192",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zip#7178",
     1,
     0,
     "Mestre das Raids"
