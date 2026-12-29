@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-29T22:20:53.550Z",
+ "updatedAt": "2026-12-29T22:50:53.725Z",
  "creator": {
   "fullClears": 1067,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31735,
-  "fullClears": 25808
+  "completions": 31739,
+  "fullClears": 25812
  },
  "servers": [
   {
@@ -44,20 +44,20 @@
     "Mestre das Raids"
    ],
    [
+    "zPandah#4578",
+    4,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "cosmyell#5986",
     3,
     0,
     "Mestre das Raids"
    ],
    [
-    "zPandah#4578",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "J#9375",
-    1,
+    2,
     0,
     "Mestre das Raids"
    ],
@@ -68,7 +68,19 @@
     "Lenda das Raids"
    ],
    [
+    "Yuu#0404",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "Zeus12213#1192",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zip#7178",
     1,
     0,
     "Mestre das Raids"
@@ -82,20 +94,20 @@
     "Mestre das Raids"
    ],
    [
+    "zPandah#4578",
+    4,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "cosmyell#5986",
     3,
     0,
     "Mestre das Raids"
    ],
    [
-    "zPandah#4578",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "J#9375",
-    1,
+    2,
     0,
     "Mestre das Raids"
    ],
@@ -106,7 +118,19 @@
     "Lenda das Raids"
    ],
    [
+    "Yuu#0404",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "Zeus12213#1192",
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zip#7178",
     1,
     0,
     "Mestre das Raids"
@@ -115,7 +139,7 @@
   "geral": [
    [
     "Yuu#0404",
-    4823,
+    4824,
     101,
     "Mestre das Raids"
    ],
@@ -139,7 +163,7 @@
    ],
    [
     "zPandah#4578",
-    1678,
+    1679,
     438,
     "Mestre das Raids"
    ],
@@ -151,7 +175,7 @@
    ],
    [
     "J#9375",
-    1204,
+    1205,
     139,
     "Mestre das Raids"
    ],
