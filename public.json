@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-29T04:50:49.470Z",
+ "updatedAt": "2026-12-29T05:20:49.649Z",
  "creator": {
   "fullClears": 1067,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31696,
-  "fullClears": 25770
+  "completions": 31702,
+  "fullClears": 25776
  },
  "servers": [
   {
@@ -39,31 +39,31 @@
   "hoje": [
    [
     "cosmyell#5986",
-    11,
+    12,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    8,
+    9,
     0,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    8,
+    9,
     0,
     "Mestre das Raids"
    ],
    [
     "uremmy#2715",
-    8,
+    9,
     0,
     "Mestre das Raids"
    ],
    [
     "Yuu#0404",
-    8,
+    9,
     0,
     "Mestre das Raids"
    ],
@@ -74,16 +74,16 @@
     "Mestre das Raids"
    ],
    [
+    "Ren#1693",
+    4,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Zeus12213#1192",
     4,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    3,
-    0,
-    "Lenda das Raids"
    ],
    [
     "Blasco#5469",
@@ -101,25 +101,25 @@
   "semana": [
    [
     "cosmyell#5986",
-    74,
+    75,
     1,
     "Mestre das Raids"
    ],
    [
     "aycloxz#6173",
-    70,
+    71,
     0,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    67,
+    68,
     0,
     "Mestre das Raids"
    ],
    [
     "Yuu#0404",
-    66,
+    67,
     0,
     "Mestre das Raids"
    ],
@@ -149,13 +149,13 @@
    ],
    [
     "Ren#1693",
-    25,
+    26,
     3,
     "Lenda das Raids"
    ],
    [
     "uremmy#2715",
-    25,
+    26,
     0,
     "Mestre das Raids"
    ]
@@ -163,13 +163,13 @@
   "geral": [
    [
     "Yuu#0404",
-    4819,
+    4820,
     101,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3397,
+    3398,
     143,
     "Mestre das Raids"
    ],
@@ -181,7 +181,7 @@
    ],
    [
     "aycloxz#6173",
-    2024,
+    2025,
     66,
     "Mestre das Raids"
    ],
@@ -211,7 +211,7 @@
    ],
    [
     "uremmy#2715",
-    801,
+    802,
     587,
     "Mestre das Raids"
    ],
