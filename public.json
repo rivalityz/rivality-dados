@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-30T00:20:54.052Z",
+ "updatedAt": "2026-12-30T00:50:54.089Z",
  "creator": {
-  "fullClears": 1067,
+  "fullClears": 1068,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31742,
-  "fullClears": 25815
+  "completions": 31749,
+  "fullClears": 25822
  },
  "servers": [
   {
@@ -44,6 +44,12 @@
     "Mestre das Raids"
    ],
    [
+    "Ren#1693",
+    4,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "zPandah#4578",
     4,
     0,
@@ -56,13 +62,19 @@
     "Mestre das Raids"
    ],
    [
-    "Ren#1693",
-    3,
+    "J#9375",
+    2,
     0,
-    "Lenda das Raids"
+    "Mestre das Raids"
    ],
    [
-    "J#9375",
+    "Yuu#0404",
+    2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zeus12213#1192",
     2,
     0,
     "Mestre das Raids"
@@ -74,13 +86,13 @@
     "Mestre das Raids"
    ],
    [
-    "Yuu#0404",
+    "atomz#1187",
     1,
     0,
     "Mestre das Raids"
    ],
    [
-    "Zeus12213#1192",
+    "aycloxz#6173",
     1,
     0,
     "Mestre das Raids"
@@ -94,6 +106,12 @@
     "Mestre das Raids"
    ],
    [
+    "Ren#1693",
+    4,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "zPandah#4578",
     4,
     0,
@@ -106,13 +124,19 @@
     "Mestre das Raids"
    ],
    [
-    "Ren#1693",
-    3,
+    "J#9375",
+    2,
     0,
-    "Lenda das Raids"
+    "Mestre das Raids"
    ],
    [
-    "J#9375",
+    "Yuu#0404",
+    2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zeus12213#1192",
     2,
     0,
     "Mestre das Raids"
@@ -124,13 +148,13 @@
     "Mestre das Raids"
    ],
    [
-    "Yuu#0404",
+    "atomz#1187",
     1,
     0,
     "Mestre das Raids"
    ],
    [
-    "Zeus12213#1192",
+    "aycloxz#6173",
     1,
     0,
     "Mestre das Raids"
@@ -139,13 +163,13 @@
   "geral": [
    [
     "Yuu#0404",
-    4824,
+    4825,
     101,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3401,
+    3402,
     143,
     "Mestre das Raids"
    ],
@@ -157,7 +181,7 @@
    ],
    [
     "aycloxz#6173",
-    2028,
+    2029,
     66,
     "Mestre das Raids"
    ],
@@ -181,13 +205,13 @@
    ],
    [
     "Rivality#3977",
-    1067,
+    1068,
     64,
     "Mestre das Raids"
    ],
    [
     "uremmy#2715",
-    805,
+    806,
     587,
     "Mestre das Raids"
    ],
