@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-30T18:50:57.332Z",
+ "updatedAt": "2026-12-30T19:20:57.340Z",
  "creator": {
   "fullClears": 1071,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31777,
-  "fullClears": 25848
+  "completions": 31778,
+  "fullClears": 25849
  },
  "servers": [
   {
@@ -38,6 +38,12 @@
  "leaderboard": {
   "hoje": [
    [
+    "Ren#1693",
+    1,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Sanvoat#4994",
     0,
     2,
@@ -47,7 +53,7 @@
   "semana": [
    [
     "Ren#1693",
-    7,
+    8,
     0,
     "Lenda das Raids"
    ],
