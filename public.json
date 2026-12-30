@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-30T09:50:55.606Z",
+ "updatedAt": "2026-12-30T10:20:56.152Z",
  "creator": {
   "fullClears": 1071,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31771,
-  "fullClears": 25844
+  "completions": 31772,
+  "fullClears": 25845
  },
  "servers": [
   {
