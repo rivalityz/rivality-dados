@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-30T02:20:54.302Z",
+ "updatedAt": "2026-12-30T02:50:54.351Z",
  "creator": {
-  "fullClears": 1070,
+  "fullClears": 1071,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31760,
-  "fullClears": 25833
+  "completions": 31764,
+  "fullClears": 25837
  },
  "servers": [
   {
@@ -38,6 +38,24 @@
  "leaderboard": {
   "hoje": [
    [
+    "Yuu#0404",
+    5,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "atomz#1187",
+    4,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    4,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "LA FLAME#1434",
     4,
     0,
@@ -50,7 +68,7 @@
     "Lenda das Raids"
    ],
    [
-    "Yuu#0404",
+    "Rivality#3977",
     4,
     0,
     "Mestre das Raids"
@@ -62,25 +80,7 @@
     "Mestre das Raids"
    ],
    [
-    "atomz#1187",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "cosmyell#5986",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Rivality#3977",
     3,
     0,
     "Mestre das Raids"
@@ -100,6 +100,24 @@
   ],
   "semana": [
    [
+    "Yuu#0404",
+    5,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "atomz#1187",
+    4,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    4,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "LA FLAME#1434",
     4,
     0,
@@ -112,7 +130,7 @@
     "Lenda das Raids"
    ],
    [
-    "Yuu#0404",
+    "Rivality#3977",
     4,
     0,
     "Mestre das Raids"
@@ -124,25 +142,7 @@
     "Mestre das Raids"
    ],
    [
-    "atomz#1187",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "aycloxz#6173",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "cosmyell#5986",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Rivality#3977",
     3,
     0,
     "Mestre das Raids"
@@ -163,13 +163,13 @@
   "geral": [
    [
     "Yuu#0404",
-    4827,
+    4828,
     101,
     "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    3404,
+    3405,
     143,
     "Mestre das Raids"
    ],
@@ -181,7 +181,7 @@
    ],
    [
     "aycloxz#6173",
-    2031,
+    2032,
     66,
     "Mestre das Raids"
    ],
@@ -205,7 +205,7 @@
    ],
    [
     "Rivality#3977",
-    1070,
+    1071,
     64,
     "Mestre das Raids"
    ],
