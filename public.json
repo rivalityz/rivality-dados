@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-30T02:50:54.351Z",
+ "updatedAt": "2026-12-30T03:20:54.402Z",
  "creator": {
   "fullClears": 1071,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31764,
-  "fullClears": 25837
+  "completions": 31766,
+  "fullClears": 25839
  },
  "servers": [
   {
@@ -38,6 +38,12 @@
  "leaderboard": {
   "hoje": [
    [
+    "Ren#1693",
+    5,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Yuu#0404",
     5,
     0,
@@ -60,12 +66,6 @@
     4,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    4,
-    0,
-    "Lenda das Raids"
    ],
    [
     "Rivality#3977",
@@ -100,6 +100,12 @@
   ],
   "semana": [
    [
+    "Ren#1693",
+    5,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "Yuu#0404",
     5,
     0,
@@ -122,12 +128,6 @@
     4,
     0,
     "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    4,
-    0,
-    "Lenda das Raids"
    ],
    [
     "Rivality#3977",
@@ -175,7 +175,7 @@
    ],
    [
     "girls kissing#7292",
-    3375,
+    3376,
     8,
     "Mestre das Raids"
    ],
