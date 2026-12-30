@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-30T23:20:58.929Z",
+ "updatedAt": "2026-12-30T23:50:58.936Z",
  "creator": {
-  "fullClears": 1073,
+  "fullClears": 1074,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31810,
-  "fullClears": 25881
+  "completions": 31815,
+  "fullClears": 25886
  },
  "servers": [
   {
@@ -39,15 +39,21 @@
   "hoje": [
    [
     "Zip#7178",
-    23,
+    24,
     0,
     "Mestre das Raids"
    ],
    [
     "Ren#1693",
-    3,
+    4,
     0,
     "Lenda das Raids"
+   ],
+   [
+    "Rivality#3977",
+    3,
+    0,
+    "Mestre das Raids"
    ],
    [
     "girls kissing#7292",
@@ -56,7 +62,7 @@
     "Mestre das Raids"
    ],
    [
-    "Rivality#3977",
+    "J#9375",
     2,
     0,
     "Mestre das Raids"
@@ -68,7 +74,7 @@
     "Mestre das Raids"
    ],
    [
-    "J#9375",
+    "fireblade#1541",
     1,
     0,
     "Mestre das Raids"
@@ -83,13 +89,13 @@
   "semana": [
    [
     "Zip#7178",
-    25,
+    26,
     0,
     "Mestre das Raids"
    ],
    [
     "Ren#1693",
-    10,
+    11,
     0,
     "Lenda das Raids"
    ],
@@ -101,7 +107,7 @@
    ],
    [
     "Rivality#3977",
-    6,
+    7,
     0,
     "Mestre das Raids"
    ],
@@ -130,14 +136,14 @@
     "Mestre das Raids"
    ],
    [
-    "LA FLAME#1434",
+    "J#9375",
     4,
     0,
     "Mestre das Raids"
    ],
    [
-    "cosmyell#5986",
-    3,
+    "LA FLAME#1434",
+    4,
     0,
     "Mestre das Raids"
    ]
@@ -181,13 +187,13 @@
    ],
    [
     "J#9375",
-    1206,
+    1207,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1073,
+    1074,
     64,
     "Mestre das Raids"
    ],
