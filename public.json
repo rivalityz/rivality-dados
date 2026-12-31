@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-31T07:21:01.438Z",
+ "updatedAt": "2026-12-31T07:51:01.500Z",
  "creator": {
   "fullClears": 1085,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31860,
-  "fullClears": 25930
+  "completions": 31862,
+  "fullClears": 25932
  },
  "servers": [
   {
@@ -62,20 +62,26 @@
     "Mestre das Raids"
    ],
    [
+    "Ren#1693",
+    5,
+    0,
+    "Lenda das Raids"
+   ],
+   [
     "zPandah#4578",
     5,
     0,
     "Mestre das Raids"
    ],
    [
-    "Ren#1693",
-    4,
-    0,
-    "Lenda das Raids"
-   ],
-   [
     "LA FLAME#1434",
     3,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "cosmyell#5986",
+    2,
     0,
     "Mestre das Raids"
    ],
@@ -89,12 +95,6 @@
     "Blasco#5469",
     1,
     1,
-    "Mestre das Raids"
-   ],
-   [
-    "cosmyell#5986",
-    1,
-    0,
     "Mestre das Raids"
    ]
   ],
@@ -119,7 +119,7 @@
    ],
    [
     "Ren#1693",
-    11,
+    12,
     0,
     "Lenda das Raids"
    ],
@@ -148,14 +148,14 @@
     "Mestre das Raids"
    ],
    [
-    "Yuu#0404",
+    "cosmyell#5986",
     5,
     0,
     "Mestre das Raids"
    ],
    [
-    "aycloxz#6173",
-    4,
+    "Yuu#0404",
+    5,
     0,
     "Mestre das Raids"
    ]
