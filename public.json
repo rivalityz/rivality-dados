@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-31T21:51:04.186Z",
+ "updatedAt": "2026-12-31T22:21:04.242Z",
  "creator": {
-  "fullClears": 1092,
+  "fullClears": 1093,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31899,
-  "fullClears": 25966
+  "completions": 31905,
+  "fullClears": 25972
  },
  "servers": [
   {
@@ -39,45 +39,45 @@
   "hoje": [
    [
     "Rivality#3977",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    5,
+    6,
     0,
     "Mestre das Raids"
    ],
    [
     "LA FLAME#1434",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "girls kissing#7292",
-    2,
+    3,
     0,
     "Mestre das Raids"
    ],
    [
     "fireblade#1541",
-    1,
+    2,
     1,
     "Mestre das Raids"
+   ],
+   [
+    "Mala_cabado#0249",
+    1,
+    1,
+    "Caçador de Raids"
    ],
    [
     "Ren#1693",
     1,
     0,
     "Lenda das Raids"
-   ],
-   [
-    "Mala_cabado#0249",
-    0,
-    1,
-    "Guardião Iniciado"
    ]
   ],
   "semana": [
@@ -89,7 +89,7 @@
    ],
    [
     "Rivality#3977",
-    25,
+    26,
     0,
     "Mestre das Raids"
    ],
@@ -107,7 +107,7 @@
    ],
    [
     "J#9375",
-    12,
+    13,
     0,
     "Mestre das Raids"
    ],
@@ -118,26 +118,26 @@
     "Mestre das Raids"
    ],
    [
+    "girls kissing#7292",
+    11,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "LA FLAME#1434",
+    11,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "zPandah#4578",
     11,
     0,
     "Mestre das Raids"
    ],
    [
-    "girls kissing#7292",
-    10,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    10,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "fireblade#1541",
-    7,
+    8,
     1,
     "Mestre das Raids"
    ]
@@ -157,7 +157,7 @@
    ],
    [
     "girls kissing#7292",
-    3385,
+    3386,
     8,
     "Mestre das Raids"
    ],
@@ -175,19 +175,19 @@
    ],
    [
     "LA FLAME#1434",
-    1517,
+    1518,
     29,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    1215,
+    1216,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1092,
+    1093,
     64,
     "Mestre das Raids"
    ],
