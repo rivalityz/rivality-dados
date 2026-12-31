@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-31T00:20:58.938Z",
+ "updatedAt": "2026-12-31T00:50:58.946Z",
  "creator": {
-  "fullClears": 1074,
+  "fullClears": 1075,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31815,
-  "fullClears": 25886
+  "completions": 31817,
+  "fullClears": 25888
  },
  "servers": [
   {
@@ -51,18 +51,18 @@
    ],
    [
     "Rivality#3977",
+    4,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "J#9375",
     3,
     0,
     "Mestre das Raids"
    ],
    [
     "girls kissing#7292",
-    2,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
     2,
     0,
     "Mestre das Raids"
@@ -107,13 +107,19 @@
    ],
    [
     "Rivality#3977",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
    [
     "zPandah#4578",
     6,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "J#9375",
+    5,
     0,
     "Mestre das Raids"
    ],
@@ -131,12 +137,6 @@
    ],
    [
     "aycloxz#6173",
-    4,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
     4,
     0,
     "Mestre das Raids"
@@ -187,13 +187,13 @@
    ],
    [
     "J#9375",
-    1207,
+    1208,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1074,
+    1075,
     64,
     "Mestre das Raids"
    ],
