@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-31T20:51:03.580Z",
+ "updatedAt": "2026-12-31T21:21:04.137Z",
  "creator": {
-  "fullClears": 1090,
+  "fullClears": 1091,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31892,
-  "fullClears": 25961
+  "completions": 31896,
+  "fullClears": 25963
  },
  "servers": [
   {
@@ -39,13 +39,13 @@
   "hoje": [
    [
     "Rivality#3977",
-    5,
+    6,
     0,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
@@ -64,7 +64,7 @@
    [
     "fireblade#1541",
     1,
-    0,
+    1,
     "Mestre das Raids"
    ],
    [
@@ -72,6 +72,12 @@
     1,
     0,
     "Lenda das Raids"
+   ],
+   [
+    "Mala_cabado#0249",
+    0,
+    1,
+    "Guardião Iniciado"
    ]
   ],
   "semana": [
@@ -83,7 +89,7 @@
    ],
    [
     "Rivality#3977",
-    23,
+    24,
     0,
     "Mestre das Raids"
    ],
@@ -106,6 +112,12 @@
     "Mestre das Raids"
    ],
    [
+    "J#9375",
+    11,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "zPandah#4578",
     11,
     0,
@@ -113,12 +125,6 @@
    ],
    [
     "girls kissing#7292",
-    10,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
     10,
     0,
     "Mestre das Raids"
@@ -132,7 +138,7 @@
    [
     "fireblade#1541",
     7,
-    0,
+    1,
     "Mestre das Raids"
    ]
   ],
@@ -175,13 +181,13 @@
    ],
    [
     "J#9375",
-    1213,
+    1214,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1090,
+    1091,
     64,
     "Mestre das Raids"
    ],
