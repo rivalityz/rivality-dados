@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2026-12-31T16:51:02.852Z",
+ "updatedAt": "2026-12-31T17:21:02.905Z",
  "creator": {
   "fullClears": 1085,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31876,
-  "fullClears": 25945
+  "completions": 31879,
+  "fullClears": 25948
  },
  "servers": [
   {
@@ -38,62 +38,8 @@
  "leaderboard": {
   "hoje": [
    [
-    "Zip#7178",
-    29,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    17,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Rivality#3977",
-    14,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "cosmyell#5986",
-    7,
-    1,
-    "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    7,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "zPandah#4578",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "fireblade#1541",
-    5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "girls kissing#7292",
-    2,
+    1,
     0,
     "Mestre das Raids"
    ]
@@ -124,20 +70,26 @@
     "Lenda das Raids"
    ],
    [
+    "cosmyell#5986",
+    11,
+    1,
+    "Mestre das Raids"
+   ],
+   [
     "zPandah#4578",
     11,
     0,
     "Mestre das Raids"
    ],
    [
-    "cosmyell#5986",
-    10,
-    1,
+    "girls kissing#7292",
+    8,
+    0,
     "Mestre das Raids"
    ],
    [
-    "girls kissing#7292",
-    8,
+    "fireblade#1541",
+    7,
     0,
     "Mestre das Raids"
    ],
@@ -150,12 +102,6 @@
    [
     "LA FLAME#1434",
     7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "fireblade#1541",
-    5,
     0,
     "Mestre das Raids"
    ]
