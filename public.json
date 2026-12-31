@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-31T19:51:03.220Z",
+ "updatedAt": "2026-12-31T20:21:03.501Z",
  "creator": {
-  "fullClears": 1088,
+  "fullClears": 1089,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31886,
-  "fullClears": 25955
+  "completions": 31889,
+  "fullClears": 25958
  },
  "servers": [
   {
@@ -39,12 +39,18 @@
   "hoje": [
    [
     "Rivality#3977",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
    [
     "girls kissing#7292",
+    2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "J#9375",
     2,
     0,
     "Mestre das Raids"
@@ -56,7 +62,7 @@
     "Mestre das Raids"
    ],
    [
-    "J#9375",
+    "LA FLAME#1434",
     1,
     0,
     "Mestre das Raids"
@@ -76,13 +82,13 @@
     "Mestre das Raids"
    ],
    [
-    "atomz#1187",
-    21,
+    "Rivality#3977",
+    22,
     0,
     "Mestre das Raids"
    ],
    [
-    "Rivality#3977",
+    "atomz#1187",
     21,
     0,
     "Mestre das Raids"
@@ -113,18 +119,18 @@
    ],
    [
     "J#9375",
+    9,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "LA FLAME#1434",
     8,
     0,
     "Mestre das Raids"
    ],
    [
     "fireblade#1541",
-    7,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
     7,
     0,
     "Mestre das Raids"
@@ -163,19 +169,19 @@
    ],
    [
     "LA FLAME#1434",
-    1514,
+    1515,
     29,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    1211,
+    1212,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1088,
+    1089,
     64,
     "Mestre das Raids"
    ],
