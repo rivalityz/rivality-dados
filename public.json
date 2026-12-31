@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2026-12-31T00:50:58.946Z",
+ "updatedAt": "2026-12-31T01:20:58.948Z",
  "creator": {
-  "fullClears": 1075,
+  "fullClears": 1077,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31817,
-  "fullClears": 25888
+  "completions": 31821,
+  "fullClears": 25892
  },
  "servers": [
   {
@@ -44,22 +44,22 @@
     "Mestre das Raids"
    ],
    [
-    "Ren#1693",
-    4,
-    0,
-    "Lenda das Raids"
-   ],
-   [
     "Rivality#3977",
-    4,
+    6,
     0,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    3,
+    4,
     0,
     "Mestre das Raids"
+   ],
+   [
+    "Ren#1693",
+    4,
+    0,
+    "Lenda das Raids"
    ],
    [
     "girls kissing#7292",
@@ -70,6 +70,12 @@
    [
     "zPandah#4578",
     2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "atomz#1187",
+    1,
     0,
     "Mestre das Raids"
    ],
@@ -100,14 +106,20 @@
     "Lenda das Raids"
    ],
    [
+    "Rivality#3977",
+    10,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "girls kissing#7292",
     8,
     0,
     "Mestre das Raids"
    ],
    [
-    "Rivality#3977",
-    8,
+    "J#9375",
+    6,
     0,
     "Mestre das Raids"
    ],
@@ -118,7 +130,7 @@
     "Mestre das Raids"
    ],
    [
-    "J#9375",
+    "atomz#1187",
     5,
     0,
     "Mestre das Raids"
@@ -126,12 +138,6 @@
    [
     "Yuu#0404",
     5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    4,
     0,
     "Mestre das Raids"
    ],
@@ -157,7 +163,7 @@
    ],
    [
     "atomz#1187",
-    3405,
+    3406,
     143,
     "Mestre das Raids"
    ],
@@ -187,13 +193,13 @@
    ],
    [
     "J#9375",
-    1208,
+    1209,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1075,
+    1077,
     64,
     "Mestre das Raids"
    ],
