@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2027-01-01T05:51:04.976Z",
+ "updatedAt": "2027-01-01T06:21:04.998Z",
  "creator": {
   "fullClears": 1096,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31917,
-  "fullClears": 25984
+  "completions": 31918,
+  "fullClears": 25985
  },
  "servers": [
   {
@@ -56,6 +56,12 @@
     "Mestre das Raids"
    ],
    [
+    "atomz#1187",
+    3,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "girls kissing#7292",
     3,
     0,
@@ -65,12 +71,6 @@
     "fireblade#1541",
     2,
     1,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    2,
-    0,
     "Mestre das Raids"
    ],
    [
@@ -113,7 +113,7 @@
    ],
    [
     "atomz#1187",
-    23,
+    24,
     0,
     "Mestre das Raids"
    ],
@@ -169,7 +169,7 @@
    ],
    [
     "atomz#1187",
-    3424,
+    3425,
     143,
     "Mestre das Raids"
    ],
