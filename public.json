@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2027-01-01T09:21:05.496Z",
+ "updatedAt": "2027-01-01T09:51:05.542Z",
  "creator": {
   "fullClears": 1096,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31923,
-  "fullClears": 25990
+  "completions": 31924,
+  "fullClears": 25991
  },
  "servers": [
   {
@@ -63,7 +63,7 @@
    ],
    [
     "Ren#1693",
-    4,
+    5,
     0,
     "Lenda das Raids"
    ],
@@ -119,7 +119,7 @@
    ],
    [
     "Ren#1693",
-    18,
+    19,
     0,
     "Lenda das Raids"
    ],
