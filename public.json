@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2027-01-01T18:51:08.500Z",
+ "updatedAt": "2027-01-01T19:21:08.542Z",
  "creator": {
   "fullClears": 1098,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31929,
-  "fullClears": 25996
+  "completions": 31930,
+  "fullClears": 25997
  },
  "servers": [
   {
@@ -51,7 +51,7 @@
    ],
    [
     "zPandah#4578",
-    1,
+    2,
     0,
     "Mestre das Raids"
    ]
@@ -89,7 +89,7 @@
    ],
    [
     "zPandah#4578",
-    13,
+    14,
     0,
     "Mestre das Raids"
    ],
@@ -145,7 +145,7 @@
    ],
    [
     "zPandah#4578",
-    1688,
+    1689,
     438,
     "Mestre das Raids"
    ],
