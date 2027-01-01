@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2027-01-01T16:51:08.295Z",
+ "updatedAt": "2027-01-01T17:21:08.357Z",
  "creator": {
   "fullClears": 1096,
   "checkpoints": 64,
@@ -36,68 +36,7 @@
   }
  ],
  "leaderboard": {
-  "hoje": [
-   [
-    "Rivality#3977",
-    11,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "J#9375",
-    8,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "atomz#1187",
-    5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "LA FLAME#1434",
-    5,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Ren#1693",
-    5,
-    0,
-    "Lenda das Raids"
-   ],
-   [
-    "girls kissing#7292",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "α#3159",
-    3,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "fireblade#1541",
-    2,
-    1,
-    "Mestre das Raids"
-   ],
-   [
-    "Mala_cabado#0249",
-    1,
-    1,
-    "Caçador de Raids"
-   ],
-   [
-    "zPandah#4578",
-    1,
-    0,
-    "Mestre das Raids"
-   ]
-  ],
+  "hoje": [],
   "semana": [
    [
     "Zip#7178",
