@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2027-01-01T22:51:08.891Z",
+ "updatedAt": "2027-01-01T23:21:08.945Z",
  "creator": {
   "fullClears": 1104,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31960,
-  "fullClears": 26027
+  "completions": 31962,
+  "fullClears": 26029
  },
  "servers": [
   {
@@ -45,7 +45,7 @@
    ],
    [
     "Zip#7178",
-    5,
+    7,
     0,
     "Mestre das Raids"
    ],
@@ -100,14 +100,14 @@
   ],
   "semana": [
    [
-    "Rivality#3977",
-    37,
+    "Zip#7178",
+    38,
     0,
     "Mestre das Raids"
    ],
    [
-    "Zip#7178",
-    36,
+    "Rivality#3977",
+    37,
     0,
     "Mestre das Raids"
    ],
