@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2027-01-01T05:21:04.909Z",
+ "updatedAt": "2027-01-01T05:51:04.976Z",
  "creator": {
   "fullClears": 1096,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31915,
-  "fullClears": 25982
+  "completions": 31917,
+  "fullClears": 25984
  },
  "servers": [
   {
@@ -68,10 +68,22 @@
     "Mestre das Raids"
    ],
    [
+    "atomz#1187",
+    2,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "Ren#1693",
     2,
     0,
     "Lenda das Raids"
+   ],
+   [
+    "α#3159",
+    2,
+    0,
+    "Mestre das Raids"
    ],
    [
     "Mala_cabado#0249",
@@ -80,19 +92,7 @@
     "Caçador de Raids"
    ],
    [
-    "atomz#1187",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
     "zPandah#4578",
-    1,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "α#3159",
     1,
     0,
     "Mestre das Raids"
@@ -113,7 +113,7 @@
    ],
    [
     "atomz#1187",
-    22,
+    23,
     0,
     "Mestre das Raids"
    ],
@@ -169,7 +169,7 @@
    ],
    [
     "atomz#1187",
-    3423,
+    3424,
     143,
     "Mestre das Raids"
    ],
