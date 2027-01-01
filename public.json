@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2027-01-01T21:21:08.709Z",
+ "updatedAt": "2027-01-01T21:51:08.773Z",
  "creator": {
-  "fullClears": 1100,
+  "fullClears": 1101,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 31935,
-  "fullClears": 26002
+  "completions": 31943,
+  "fullClears": 26010
  },
  "servers": [
   {
@@ -39,7 +39,7 @@
   "hoje": [
    [
     "Rivality#3977",
-    4,
+    5,
     0,
     "Mestre das Raids"
    ],
@@ -51,6 +51,12 @@
    ],
    [
     "LA FLAME#1434",
+    3,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zip#7178",
     2,
     0,
     "Mestre das Raids"
@@ -60,30 +66,54 @@
     2,
     0,
     "Mestre das Raids"
-   ]
-  ],
-  "semana": [
-   [
-    "Rivality#3977",
-    33,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "Zip#7178",
-    31,
-    0,
-    "Mestre das Raids"
    ],
    [
     "atomz#1187",
-    26,
+    1,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "aycloxz#6173",
+    1,
     0,
     "Mestre das Raids"
    ],
    [
     "Ren#1693",
-    19,
+    1,
+    0,
+    "Lenda das Raids"
+   ],
+   [
+    "uremmy#2715",
+    1,
+    0,
+    "Mestre das Raids"
+   ]
+  ],
+  "semana": [
+   [
+    "Rivality#3977",
+    34,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Zip#7178",
+    33,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "atomz#1187",
+    27,
+    0,
+    "Mestre das Raids"
+   ],
+   [
+    "Ren#1693",
+    20,
     0,
     "Lenda das Raids"
    ],
@@ -95,7 +125,7 @@
    ],
    [
     "LA FLAME#1434",
-    14,
+    15,
     0,
     "Mestre das Raids"
    ],
@@ -133,7 +163,7 @@
    ],
    [
     "atomz#1187",
-    3427,
+    3428,
     143,
     "Mestre das Raids"
    ],
@@ -145,7 +175,7 @@
    ],
    [
     "aycloxz#6173",
-    2032,
+    2033,
     66,
     "Mestre das Raids"
    ],
@@ -157,7 +187,7 @@
    ],
    [
     "LA FLAME#1434",
-    1521,
+    1522,
     29,
     "Mestre das Raids"
    ],
@@ -169,13 +199,13 @@
    ],
    [
     "Rivality#3977",
-    1100,
+    1101,
     64,
     "Mestre das Raids"
    ],
    [
     "uremmy#2715",
-    808,
+    809,
     587,
     "Mestre das Raids"
    ],
