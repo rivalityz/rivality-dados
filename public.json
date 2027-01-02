@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2027-01-02T15:21:11.963Z",
+ "updatedAt": "2027-01-02T15:51:11.996Z",
  "creator": {
   "fullClears": 1112,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 32014,
-  "fullClears": 26081
+  "completions": 32015,
+  "fullClears": 26082
  },
  "servers": [
   {
@@ -56,6 +56,12 @@
     "Mestre das Raids"
    ],
    [
+    "fireblade#1541",
+    11,
+    0,
+    "Mestre das Raids"
+   ],
+   [
     "uremmy#2715",
     11,
     0,
@@ -64,12 +70,6 @@
    [
     "Zip#7178",
     11,
-    0,
-    "Mestre das Raids"
-   ],
-   [
-    "fireblade#1541",
-    10,
     0,
     "Mestre das Raids"
    ],
@@ -125,7 +125,7 @@
    ],
    [
     "fireblade#1541",
-    18,
+    19,
     1,
     "Mestre das Raids"
    ],
