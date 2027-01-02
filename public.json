@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updatedAt": "2027-01-02T10:51:11.178Z",
+ "updatedAt": "2027-01-02T11:21:11.468Z",
  "creator": {
   "fullClears": 1112,
   "checkpoints": 64,
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 32013,
-  "fullClears": 26080
+  "completions": 32014,
+  "fullClears": 26081
  },
  "servers": [
   {
@@ -75,7 +75,7 @@
    ],
    [
     "Ren#1693",
-    7,
+    8,
     0,
     "Mestre das Raids"
    ],
@@ -119,7 +119,7 @@
    ],
    [
     "Ren#1693",
-    26,
+    27,
     0,
     "Mestre das Raids"
    ],
