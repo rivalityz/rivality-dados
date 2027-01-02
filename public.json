@@ -1,8 +1,8 @@
 {
  "sample": false,
- "updatedAt": "2027-01-02T16:21:12.028Z",
+ "updatedAt": "2027-01-02T16:51:12.036Z",
  "creator": {
-  "fullClears": 1112,
+  "fullClears": 1113,
   "checkpoints": 64,
   "division": "🎓 Teacher · +1000",
   "title": "Mestre das Raids"
@@ -10,8 +10,8 @@
  "stats": {
   "players": 29,
   "servers": 6,
-  "completions": 32016,
-  "fullClears": 26083
+  "completions": 32019,
+  "fullClears": 26086
  },
  "servers": [
   {
@@ -39,13 +39,13 @@
   "hoje": [
    [
     "Rivality#3977",
-    16,
+    17,
     0,
     "Mestre das Raids"
    ],
    [
     "fireblade#1541",
-    12,
+    13,
     0,
     "Mestre das Raids"
    ],
@@ -87,7 +87,7 @@
    ],
    [
     "J#9375",
-    3,
+    4,
     0,
     "Mestre das Raids"
    ],
@@ -101,7 +101,7 @@
   "semana": [
    [
     "Rivality#3977",
-    45,
+    46,
     0,
     "Mestre das Raids"
    ],
@@ -125,13 +125,13 @@
    ],
    [
     "fireblade#1541",
-    20,
+    21,
     1,
     "Mestre das Raids"
    ],
    [
     "J#9375",
-    18,
+    19,
     0,
     "Mestre das Raids"
    ],
@@ -199,13 +199,13 @@
    ],
    [
     "J#9375",
-    1221,
+    1222,
     139,
     "Mestre das Raids"
    ],
    [
     "Rivality#3977",
-    1112,
+    1113,
     64,
     "Mestre das Raids"
    ],
